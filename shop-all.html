@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Bags | Roset</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="roset.css">
+  <link rel="stylesheet" href="shop-all.css">
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <header class="shop-header">
+    <button class="shop-icon mobile-menu" type="button" aria-label="Browse categories" aria-expanded="false" aria-controls="shop-nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    <a class="logo" href="index.html" aria-label="Roset home">ROSET</a>
+    <nav id="shop-nav" aria-label="Shop navigation">
+      <a href="index.html">Home</a>
+      <a href="#catalog" data-browse="">All bags</a>
+      <a href="#catalog" data-browse="Clutch">Clutches</a>
+      <a href="#catalog" data-browse="Tote">Totes</a>
+      <a href="#catalog" data-browse="Shoulder bag">Shoulder bags</a>
+    </nav>
+    <div class="shop-actions">
+      <button class="shop-icon" id="open-search" type="button" aria-label="Search bags"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.7"/><path d="m16.5 16.5 5 5"/></svg></button>
+      <button class="shop-icon" id="open-bag" data-open-cart type="button" aria-label="Open shopping bag"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7.5h16l1 13H3zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span id="bag-count" data-cart-count>0</span></button>
+    </div>
+  </header>
+  <main class="catalog" id="catalog">
+    <h1>All bags</h1>
+    <form class="catalog-tools" role="search" aria-label="Find bags" hidden>
+      <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.7"/><path d="m16.5 16.5 5 5"/></svg><input type="search" id="bag-search" aria-label="Search bags" placeholder="Search bags by name, style or color"></label>
+      <label class="select-field">Style<select id="bag-type"><option value="">All styles</option></select></label>
+      <label class="select-field">Color<select id="bag-color"><option value="">All colors</option></select></label>
+      <label class="select-field">Sort by<select id="bag-sort"><option value="catalog">Default</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+    </form>
+    <div class="results-line"><span id="result-count" role="status"></span><button class="text-action" id="clear-search" type="button" hidden>Reset filters</button></div>
+    <div class="bag-grid"></div>
+    <template id="bag-card">
+      <article class="featured-product-card">
+        <div class="inner-carousel-container">
+          <div class="inner-track"></div>
+          <button type="button" class="inner-nav left" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" class="inner-nav right" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+          <div class="dots-container"></div>
+        </div>
+        <div class="featured-card-details">
+          <h2 class="featured-item-title"><a class="card-link"></a></h2>
+          <div class="featured-item-price"></div>
+          <div class="featured-item-variants"></div>
+          <div class="card-actions"><button type="button" class="card-add">Add to bag</button><button type="button" class="card-open" aria-haspopup="dialog">Quick view</button></div>
+        </div>
+      </article>
+    </template>
+    <section class="empty-results" hidden><h2>No bags found</h2><p>Try a different name, style or color.</p><button type="button" class="text-action" id="show-all">Show all bags</button></section>
+  </main>
+
+  <!-- FEATURES STRIP -->
+  <div class="features-strip">
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24"><rect x="2" y="6" width="12" height="9" rx="1"/><path d="M14 9h4l3 3v3h-7z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg>
+      <div class="feature-title">Easy returns</div>
+      <div class="feature-text">Your exchange ships out as soon as you email us.</div>
+    </div>
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M4.5 7.5h15M4.5 16.5h15"/></svg>
+      <div class="feature-title">Worldwide shipping</div>
+      <div class="feature-text">Receive your order around 3-5 days after shipment</div>
+    </div>
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24"><path d="M12 3l3 3h4v4l-3 3 3 3v4h-4l-3 3-3-3H5v-4l3-3-3-3V6h4z"/><path d="M12 9l1.5 1.5L12 15l-1.5-4.5z"/></svg>
+      <div class="feature-title">Atelier grade</div>
+      <div class="feature-text">Made with love, using high-quality premium materials</div>
+    </div>
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24"><path d="M6 3h11v14l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z"/><path d="M12 7v6M10 9h4M10 11h4"/></svg>
+      <div class="feature-title">Buy now, pay later</div>
+      <div class="feature-text">Instalments with 0% interest and no extra charges through Shop Pay</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">ROSET</div>
+        <p class="footer-note">All product content for the theme demo was kindly provided by <a href="#">BOSKEMPER</a>.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">The Company</div>
+          <a href="#">About us</a>
+          <a href="#">Journal</a>
+          <a href="#">Stockists</a>
+          <a href="#">Fit Guide</a>
+          <a href="#">FAQ</a>
+          <a href="#">Theme</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Shop Collections</div>
+          <a href="#">The City Edit</a>
+          <a href="#">Spring 2024</a>
+          <a href="#">The Resort Collection</a>
+          <a href="#">All Clothing</a>
+        </div>
+      </div>
+
+      <div class="footer-news">
+        <h3 class="footer-news-title">Sign up and save on your first order</h3>
+        <div class="footer-form-row">
+          <input class="footer-input" type="text" placeholder="First name">
+          <input class="footer-input" type="text" placeholder="Last name">
+        </div>
+        <div class="footer-email-wrap">
+          <input class="footer-input" type="email" placeholder="Your email">
+          <button class="footer-subscribe" type="button">Subscribe</button>
+        </div>
+        <div class="footer-social">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.7a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.2-4.5 4.4 0 .9.3 1.800.7 2.300.1.1.1.2.1.3l-.3 1.200c0 .2-.2.2-.4.1-1.300-.6-2.100-2.500-2.100-4 0-3.300 2.400-6.300 6.900-6.300 3.600 0 6.400 2.600 6.400 6 0 3.600-2.300 6.500-5.400 6.500-1.100 0-2.100-.6-2.400-1.200l-.7 2.500c-.2.900-.9 2-1.300 2.700A10 10 0 1 0 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.300a6 6 0 1 0 5.200 5.900V8.800a7.300 7.300 0 0 0 4.200 1.300V6.900a4.300 4.300 0 0 1-4.200-4.900z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M5.200 3.500C7.700 5.400 10.400 9.200 12 11.200c1.600-2 4.300-5.800 6.800-7.700 1.800-1.400 4.700-2.400 4.700 1 0 .7-.4 5.700-.6 6.500-.8 2.800-3.600 3.500-6.100 3.100 4.400.7 5.500 3.200 3.100 5.700-4.600 4.700-6.600-1.200-7.100-2.700-.1-.3-.1-.4-.1-.3 0-.1 0 0-.1.3-.5 1.500-2.500 7.400-7.100 2.700-2.400-2.500-1.300-5 3.100-5.700-2.500.4-5.300-.3-6.100-3.100C1.900 10.200 1.500 5.200 1.500 4.500c0-3.400 2.900-2.400 4.700-1z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        <div class="footer-currency"><span class="flag-ca"></span> Canada (CAD $) &#8964;</div>
+        <div class="footer-copy">
+          Copyright &copy; 2026, ROSET. All rights reserved. See our <a href="#">terms of use</a> and <a href="#">privacy notice</a>.<br>
+          Powered by Shopify
+        </div>
+      </div>
+      <div class="pay-icons">
+        <span class="pay-icon pay-visa">VISA</span>
+        <span class="pay-icon pay-mc"></span>
+        <span class="pay-icon pay-amex">AMEX</span>
+        <span class="pay-icon pay-pp">PayPal</span>
+        <span class="pay-icon pay-diners">Diners</span>
+        <span class="pay-icon pay-disc">DISC</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="product-view" class="shop-dialog" aria-labelledby="view-title">
+    <button class="close-dialog" aria-label="Close product view" type="button">&times;</button>
+    <div class="product-view-layout">
+      <div class="view-gallery">
+        <button type="button" id="zoom-photo" aria-label="Zoom product image" aria-pressed="false"><img id="view-photo" alt=""></button>
+        <div class="photo-controls"><button id="photo-prev" type="button" aria-label="Previous photo">&#8592;</button><span id="photo-count" aria-live="polite"></span><button id="photo-next" type="button" aria-label="Next photo">&#8594;</button></div>
+      </div>
+      <div class="view-info"><p id="view-style"></p><h2 id="view-title"></h2><p id="view-price"></p><p id="view-colors"></p><button type="button" class="primary-action" id="add-bag">Add to bag</button></div>
+    </div>
+  </dialog>
+  <script src="bag-sliders.js"></script>
+  <script src="catalog.js"></script>
+  <script src="cart.js"></script>
+  <script src="shop-all.js"></script>
+</body>
+</html>
