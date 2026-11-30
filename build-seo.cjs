@@ -376,6 +376,10 @@ const homeSchema = [
     "url": origin,
     "logo": origin + "/images/roset-hero.avif",
     "image": origin + "/images/roset-hero.avif",
+    "sameAs": [
+      "https://www.instagram.com/roset.bags",
+      "https://www.facebook.com/people/ROS%C3%88T/61595736040395/"
+    ],
     "description": "Pakistan's premier destination for luxury women's handbags, crescent shoulder bags, everyday work totes, and bridal wedding clutches with Cash on Delivery nationwide.",
     "priceRange": "PKR 5,000 - PKR 15,000",
     "currenciesAccepted": "PKR",
