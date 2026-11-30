@@ -1,0 +1,64 @@
+.cart-drawer {
+  --edge: clamp(18px, 3vw, 38px);
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(560px, 100%);
+  max-width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: #fbf9f5;
+  color: #29221c;
+  font-family: Montserrat, Arial, sans-serif;
+  overflow: hidden;
+  transform: translateX(100%);
+  transition: transform .3s ease, display .3s allow-discrete, overlay .3s allow-discrete;
+}
+.cart-drawer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  transform: translateX(0);
+  box-shadow: -8px 0 45px #251b1524;
+}
+.cart-drawer::backdrop { background: #20191366; }
+@starting-style { .cart-drawer[open] { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .cart-drawer { transition: none; } }
+body:has(.cart-drawer[open]) { overflow: hidden; }
+.cart-drawer [hidden] { display: none; }
+.cart-drawer button { cursor: pointer; font-family: inherit; color: inherit; }
+.drawer-head { padding: max(20px, env(safe-area-inset-top)) var(--edge) 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #dad3c9; }
+.drawer-head h2, .cart-empty h3 { font: 400 clamp(28px, 3vw, 38px)/1.1 'Faculty Glyphic', Georgia, serif; letter-spacing: -.045em; }
+.drawer-close { width: 44px; height: 44px; flex: none; border: 0; background: transparent; font-size: 30px; line-height: 1; }
+.drawer-body { overflow-y: auto; overscroll-behavior: contain; padding-inline: var(--edge); }
+.cart-drawer .bag-line { display: grid; grid-template-columns: clamp(78px, 17vw, 104px) minmax(0, 1fr); align-items: start; gap: 8px 18px; padding: 20px 0; border-bottom: 1px solid #e2dcd2; }
+.bag-line .cart-photo { grid-row: span 2; }
+.bag-line .cart-photo img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 6px; }
+.bag-line h3 { font-size: 16px; line-height: 1.45; font-weight: 600; }
+.cart-name { color: inherit; text-decoration: none; }
+.cart-name:hover { text-decoration: underline; }
+.cart-color, .unit-price { color: #62594f; font-size: 13px; line-height: 1.5; margin-top: 3px; }
+.line-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; margin-top: 10px; }
+.bag-quantity { display: inline-flex; align-items: center; border: 1px solid #c7bdb0; border-radius: 4px; }
+.bag-quantity button { width: 34px; height: 34px; background: transparent; border: 0; font-size: 16px; }
+.bag-quantity span { min-width: 20px; text-align: center; font-size: 13px; }
+.remove-item { background: transparent; border: 0; padding: 8px 0; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.line-total { grid-column: 2; font-size: 14px; }
+.cart-empty { display: grid; justify-items: center; gap: 18px; align-content: center; min-height: 100%; padding-block: 24px; }
+.cart-empty a { color: inherit; text-underline-offset: 4px; }
+.drawer-footer { padding: 18px var(--edge) max(18px, env(safe-area-inset-bottom)); background: #f2eee7; border-top: 1px solid #dad3c9; }
+.cart-summary p { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 10px; font-size: 14px; }
+.cart-summary .subtotal { margin-bottom: 16px; font-size: 16px; }
+.cart-drawer .drawer-continue { width: 100%; min-height: 46px; background: #3f2b20; border: 0; color: white; font-size: 14px; }
+.drawer-continue:hover { background: #291d17; }
+.cart-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#cart-status:not(:empty) { margin-top: 10px; font-size: 13px; }
+.card-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px; margin-top: 6px; }
+.catalog .card-add { background: transparent; border: 1px solid #736457; border-radius: 3px; padding: 7px 11px; font-size: 12px; }
+.catalog .card-add:hover { background: #3f2b20; color: white; }
+
+
+.drawer-checkout{display:block;margin:14px 0;padding:16px 20px;text-align:center;background:#3f2b20;color:#fff;border-radius:4px;text-decoration:none;font-size:13px;font-weight:600}.drawer-checkout[hidden]{display:none}
+

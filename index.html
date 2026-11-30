@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roset</title>
+  <title>Handbags, Shoulder Bags &amp; Clutches in Pakistan | Roset</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Montserrat:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="roset.css">
-  <link rel="stylesheet" href="cart.css">
+  <link rel="stylesheet" href="css/roset.css">
+  <link rel="stylesheet" href="css/cart.css">
   <script>
     // If any image fails to load, show a neutral placeholder instead of a broken icon
     (function () {
@@ -24,41 +24,31 @@
       }, true);
     })();
   </script>
-</head>
+<link rel="stylesheet" href="css/site-ui.css">
+<meta name="description" content="Explore Roset bags in Pakistan: everyday totes, shoulder bags and occasion clutches. Compare photos and PKR prices, then send an order inquiry."><link rel="canonical" href="https://rosetbags.com/"><meta property="og:title" content="Handbags, Shoulder Bags &amp; Clutches in Pakistan | Roset"><meta property="og:description" content="Explore Roset bags in Pakistan: everyday totes, shoulder bags and occasion clutches. Compare photos and PKR prices, then send an order inquiry."><meta property="og:url" content="https://rosetbags.com/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"></head>
 
 <body>
 
   <!-- ANNOUNCEMENT BAR -->
-  <div class="announce">
-    <button class="announce-arrow" aria-label="Previous">&lsaquo;</button>
-    <span>Free shipping on orders over $250</span>
-    <button class="announce-arrow" aria-label="Next">&rsaquo;</button>
-  </div>
+  <div class="announce"><span>Everyday companions. Occasion favourites. Discover Roset.</span></div>
 
   <!-- HERO SECTION -->
   <div class="hero" role="region" aria-label="Featured bags">
     <picture class="hero-slide">
-      <source media="(max-width: 768px)" srcset="images/roset-hero-mobile.png" width="768" height="1376">
-      <img class="hero-image" src="images/roset-hero.png" width="1344" height="756" alt="Embellished black handbag hanging from the mirror of a cream vintage car" fetchpriority="high">
+      <source media="(max-width: 768px)" srcset="images/roset-hero-mobile.avif" width="768" height="1376">
+      <img class="hero-image" src="images/roset-hero.avif" width="1344" height="756" alt="Embellished black handbag hanging from the mirror of a cream vintage car" fetchpriority="high">
     </picture>
     <picture class="hero-slide" hidden>
-      <img class="hero-image hero-second" src="images/roset-hero-second.png" width="896" height="1200" alt="Pink handbag on a cream vintage car beside the sea">
+      <img class="hero-image hero-second" src="images/roset-hero-second.avif" width="896" height="1200" alt="Pink handbag on a cream vintage car beside the sea">
     </picture>
     <div class="hero-overlay"></div>
     <header class="header">
-      <div class="logo">ROSET</div>
-      <nav class="nav-links" id="nav-links">
-        <a href="shop-all.html">Shop All Bags</a>
-        <a href="#">Dresses <svg class="chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" /></svg></a>
-        <a href="#">Tops <svg class="chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" /></svg></a>
-        <a href="#">Sale</a>
-        <a href="#">Lookbook</a>
-        <a href="#">Sections <svg class="chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" /></svg></a>
-      </nav>
+      <a class="logo" href="index.html" aria-label="Roset home">ROSET</a>
+      <nav class="nav-links" id="nav-links"><a href="shop-all.html">Shop all bags</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></nav>
       <div class="nav-icons">
-        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /></svg>
+        <button class="nav-search" data-open-search type="button" aria-label="Search bags"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /></svg></button>
         <button class="menu-toggle" id="menu-toggle" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" /></svg></button>
-        <svg class="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" /></svg>
+        
         <a class="cart-wrap" data-open-cart href="shop-all.html#cart" aria-label="View shopping bag">
           <svg viewBox="0 0 24 24"><path d="M4 7h16l-1.2 13H5.200z" /><path d="M8.500 9V6.500a3.500 3.500 0 0 1 7 0V9" /></svg>
           <span class="cart-badge" data-cart-count>0</span>
@@ -66,11 +56,11 @@
       </div>
     </header>
     <div class="hero-content">
-      <h1>A PAIR IN<br>MOTION</h1>
-      <p>Fluid satin separates that move together beautifully.</p>
+      <h1>A BAG FOR<br>EVERY MOMENT</h1>
+      <p>From everyday favourites to evening sparkle. Find your Roset bag.</p>
       <div class="btn-group">
         <a class="btn btn-solid" href="shop-all.html">Shop Now</a>
-        <button class="btn btn-outline">Lookbook</button>
+        <a class="btn btn-outline" href="#get-inspired">Explore the edit</a>
       </div>
     </div>
     <div class="overlay-card" aria-label="Featured bags">
@@ -78,7 +68,7 @@
         <button type="button" data-bag-step="-1" aria-label="Previous featured bag">&lsaquo;</button>
         <button type="button" data-bag-step="1" aria-label="Next featured bag">&rsaquo;</button>
       </div>
-      <a class="hero-bag-photo" href="product.html?id=product-10"><img src="images/hero-black-crystal-teardrop.png" alt="Black Crystal Teardrop Bag"></a>
+      <a class="hero-bag-photo" href="product.html?id=product-10"><img src="images/hero-black-crystal-teardrop.avif" alt="Black Crystal Teardrop Bag"></a>
       <div class="card-details">
         <h4><a class="hero-bag-name" href="product.html?id=product-10">Black Crystal Teardrop Bag</a></h4>
         <p>Price coming soon</p>
@@ -91,28 +81,28 @@
   <div class="marquee-wrapper">
     <div class="marquee-track">
       <div class="marquee-group">
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
       </div>
       <div class="marquee-group" aria-hidden="true">
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">End of season sale</span>
-        <span class="marquee-diamond"></span><span class="marquee-text">Shop the sale</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Everyday companions</span>
+        <span class="marquee-diamond"></span><span class="marquee-text">Discover your next favourite</span>
       </div>
     </div>
   </div>
@@ -135,52 +125,13 @@
     </div>
   </div>
 
-  <!-- COUNTDOWN BANNER -->
-  <div class="section-divider"></div>
-  <div class="countdown-wrapper">
-    <div class="countdown-banner">
-      <div class="countdown-title">GET IT BEFORE IT'S GONE</div>
-      <div class="countdown-timer">
-        <div class="time-block">
-          <div class="time-ring"><span>0</span>
-            <div class="diamond"></div>
-          </div>
-          <div class="time-label">DAYS</div>
-        </div>
-        <div class="time-sep">|</div>
-        <div class="time-block">
-          <div class="time-ring"><span>0</span>
-            <div class="diamond"></div>
-          </div>
-          <div class="time-label">HOURS</div>
-        </div>
-        <div class="time-sep">|</div>
-        <div class="time-block">
-          <div class="time-ring"><span>0</span>
-            <div class="diamond"></div>
-          </div>
-          <div class="time-label">MINUTES</div>
-        </div>
-        <div class="time-sep">|</div>
-        <div class="time-block">
-          <div class="time-ring"><span>0</span>
-            <div class="diamond"></div>
-          </div>
-          <div class="time-label">SECONDS</div>
-        </div>
-      </div>
-      <div class="countdown-offer">
-        <div class="offer-text">Get 30% off on our seasonal sale!</div>
-        <button class="btn-shop-sale">SHOP SALE</button>
-      </div>
-    </div>
-  </div>
+  <section class="edit-callout"><div><h2>A shape for every day.</h2><p>Discover totes, crossbody bags and occasion favourites in the Roset collection.</p></div><a class="btn-shop-sale" href="shop-all.html">EXPLORE ALL BAGS</a></section>
 
   <!-- MAROON WRAPPER (STATEMENT TOPS + CAROUSEL) -->
   <div class="maroon-wrapper">
     <div class="statement-feature">
       <div class="statement-img-col">
-        <img src="images/statement-shoulder-bag.png"
+        <img src="images/statement-shoulder-bag.avif"
           alt="Warm cognac suede shoulder bag with a sculpted buckle detail">
       </div>
       <div class="statement-text-col">
@@ -195,14 +146,14 @@
     </div>
 
     <div class="maroon-carousel-container">
-      <div class="nav-arrow-maroon left" id="maroon-prev"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-maroon left" id="maroon-prev" aria-label="Previous items"><svg viewBox="0 0 24 24">
           <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
-        </svg></div>
+        </svg></button>
       <div class="maroon-carousel" id="maroon-carousel"></div>
       </div>
-      <div class="nav-arrow-maroon right" id="maroon-next"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-maroon right" id="maroon-next" aria-label="Next items"><svg viewBox="0 0 24 24">
           <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
-        </svg></div>
+        </svg></button>
     </div>
   </div>
 
@@ -220,7 +171,7 @@
         <a href="shop-all.html?style=Crossbody" class="be-chic-bl-link">EXPLORE CROSSBODY BAGS</a>
       </div>
       <img class="be-chic-bl-img"
-        src="images/be-chic-crossbody-beach.png"
+        src="images/be-chic-crossbody-beach.avif"
         alt="Model carrying a cognac crossbody bag on a sunny beach beside turquoise water">
     </div>
     <div class="be-chic-bl be-chic-mobile-only">
@@ -230,29 +181,12 @@
         <a href="product.html?id=product-15" class="be-chic-bl-link">VIEW THE BAG</a>
       </div>
       <img class="be-chic-bl-img"
-        src="images/product-15-front.png"
+        src="images/product-15-front.avif"
         alt="Tan Stripe Barrel Bag with a red stripe and dark brown handles">
     </div>
   </div>
 
-  <!-- BLACK FRIDAY BANNER SECTION -->
-  <div class="bf-wrapper">
-    <div class="bf-banner">
-      <div class="bf-col bf-left">
-        <div class="bf-upto">UP TO *</div>
-        <div class="bf-huge">
-          5<span class="bf-zero">0<div class="bf-diamond"></div></span>% OFF
-        </div>
-        <div class="bf-terms">*Ends August 15, 2025, 11:59 PST. T&C's Apply</div>
-      </div>
-      <div class="bf-divider"></div>
-      <div class="bf-col bf-right">
-        <div class="bf-title">BLACK FRIDAY<br>SALE</div>
-        <div class="bf-desc">Discounts of up to 50% on select styles.</div>
-        <button class="btn-bf-shop">SHOP SALE</button>
-      </div>
-    </div>
-  </div>
+  <section class="bf-wrapper"><div class="bf-banner"><div class="bf-col bf-left"><div class="bf-upto">THE OCCASION EDIT</div><div class="bf-huge">After<br>dark.</div></div><div class="bf-divider"></div><div class="bf-col bf-right"><div class="bf-title">A LITTLE<br>SPARKLE</div><p class="bf-desc">Crystal details and statement clutches for evenings worth dressing up for.</p><a class="btn-bf-shop" href="shop-all.html?style=Clutch">EXPLORE CLUTCHES</a></div></div></section>
 
   <!-- FEATURED EDIT SECTION -->
   <div class="featured-section">
@@ -262,24 +196,24 @@
     </div>
 
     <div class="featured-carousel-container">
-      <div class="nav-arrow-featured left" id="featured-prev"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-featured left" id="featured-prev" aria-label="Previous items"><svg viewBox="0 0 24 24">
           <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
-        </svg></div>
+        </svg></button>
 
       <div class="featured-carousel" id="featured-carousel">
         <!-- Product cards are built from the generated bag catalog. -->
       </div>
 
-      <div class="nav-arrow-featured right" id="featured-next"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-featured right" id="featured-next" aria-label="Next items"><svg viewBox="0 0 24 24">
           <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
-        </svg></div>
+        </svg></button>
     </div>
   </div>
 
   <!-- RECREATE THE LOOK SECTION -->
   <div class="recreate-section">
     <div class="recreate-left">
-      <img src="images/recreate-floral-bag-lifestyle.png"
+      <img src="images/recreate-floral-bag-lifestyle.avif"
         alt="Model in an ivory outfit holding the Midnight Floral Shoulder Bag">
       <div class="hotspot" data-index="0">
         <div class="hotspot-inner">
@@ -295,22 +229,22 @@
       <div class="recreate-popup" id="recreate-popup">
         <button class="recreate-close" id="recreate-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
       <div class="recreate-slider-wrap">
-        <div class="nav-arrow-thin" id="recreate-prev"><svg viewBox="0 0 24 24">
+        <button type="button" class="nav-arrow-thin" id="recreate-prev" aria-label="Previous items"><svg viewBox="0 0 24 24">
             <path d="M15 18l-6-6 6-6" />
-          </svg></div>
+          </svg></button>
 
         <div class="recreate-window">
           <div class="recreate-track" id="recreate-track">
             <!-- Card 1 -->
             <div class="recreate-card">
-              <img src="images/product-37-front.png" alt="Midnight Floral Shoulder Bag">
+              <img src="images/product-37-front.avif" alt="Midnight Floral Shoulder Bag">
               <div class="recreate-card-title">Midnight Floral Shoulder Bag</div>
               <div class="recreate-card-price">Price coming soon</div>
               <a class="btn-choose" href="product.html?id=product-37">VIEW BAG</a>
             </div>
             <!-- Card 2 -->
             <div class="recreate-card">
-              <img src="images/product-55-front.png" alt="Peach and Cream Crossbody Bag">
+              <img src="images/product-55-front.avif" alt="Peach and Cream Crossbody Bag">
               <div class="recreate-card-title">Peach &amp; Cream Crossbody</div>
               <div class="recreate-card-price">Price coming soon</div>
               <a class="btn-choose" href="product.html?id=product-55">VIEW BAG</a>
@@ -318,9 +252,9 @@
           </div>
         </div>
 
-        <div class="nav-arrow-thin" id="recreate-next"><svg viewBox="0 0 24 24">
+        <button type="button" class="nav-arrow-thin" id="recreate-next" aria-label="Next items"><svg viewBox="0 0 24 24">
             <path d="M9 18l6-6-6-6" />
-          </svg></div>
+          </svg></button>
       </div>
       <div class="recreate-pagination" id="recreate-page">1 / 2</div>
       </div>
@@ -330,131 +264,24 @@
   <!-- LAYER SECTION -->
   <div class="layer-section">
     <div class="layer-content">
-      <h2 class="layer-title">MORE TO<br>LAYER</h2>
-      <div class="layer-subtitle">Layer coats with dresses</div>
-      <p class="layer-text">Pair a sleek trench coat or a cozy oversized wool coat with your favorite midi or maxi dress for an effortlessly chic look.</p>
+      <h2 class="layer-title">THE FINISHING<br>TOUCH</h2>
+      <div class="layer-subtitle">The bag that brings it together</div>
+      <p class="layer-text">Give your everyday look a new focal point. Explore rich textures, warm neutrals and bags with distinctive details.</p>
       <a class="btn-layer" href="shop-all.html">SHOP NOW</a>
     </div>
   </div>
 
   <!-- GET INSPIRED SECTION -->
-  <div class="inspire-section">
+  <div class="inspire-section" id="get-inspired">
     <h2 class="inspire-title">GET INSPIRED</h2>
     <div class="inspire-carousel-container">
-      <div class="nav-arrow-inspire left" id="inspire-prev"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-inspire left" id="inspire-prev" aria-label="Previous items"><svg viewBox="0 0 24 24">
           <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
-        </svg></div>
-      <div class="inspire-carousel" id="inspire-carousel">
-
-        <!-- Video Card 1 -->
-        <div class="inspire-card">
-          <div class="inspire-video-wrap">
-            <!-- 👇 Apni video ka link yahan daalo (src="...") -->
-            <video playsinline loop preload="metadata"
-              poster="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=600&auto=format&fit=crop">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn"></div>
-          </div>
-          <div class="inspire-product">
-            <img class="inspire-thumb"
-              src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=200&auto=format&fit=crop" alt="Kirsty Dress In Noir">
-            <div class="inspire-info">
-              <div class="inspire-name">Kirsty Dress In Noir</div>
-              <div class="inspire-price">$269.00</div>
-              <a href="#" class="inspire-link">Choose options</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Video Card 2 -->
-        <div class="inspire-card">
-          <div class="inspire-video-wrap">
-            <!-- 👇 Apni video ka link yahan daalo (src="...") -->
-            <video playsinline loop preload="metadata"
-              poster="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=600&auto=format&fit=crop">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn"></div>
-          </div>
-          <div class="inspire-product">
-            <img class="inspire-thumb"
-              src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=200&auto=format&fit=crop" alt="Maddie Dress In Apple">
-            <div class="inspire-info">
-              <div class="inspire-name">Maddie Dress In Apple</div>
-              <div class="inspire-price">$279.00</div>
-              <a href="#" class="inspire-link">Choose options</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Video Card 3 -->
-        <div class="inspire-card">
-          <div class="inspire-video-wrap">
-            <!-- 👇 Apni video ka link yahan daalo (src="...") -->
-            <video playsinline loop preload="metadata"
-              poster="https://images.unsplash.com/photo-1515347619362-6735a7228833?q=80&w=600&auto=format&fit=crop">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn"></div>
-          </div>
-          <div class="inspire-product">
-            <img class="inspire-thumb"
-              src="https://images.unsplash.com/photo-1515347619362-6735a7228833?q=80&w=200&auto=format&fit=crop" alt="Ella Dress In Rosé">
-            <div class="inspire-info">
-              <div class="inspire-name">Ella Dress In Rosé</div>
-              <div class="inspire-price">$259.00</div>
-              <a href="#" class="inspire-link">Choose options</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Video Card 4 -->
-        <div class="inspire-card">
-          <div class="inspire-video-wrap">
-            <!-- 👇 Apni video ka link yahan daalo (src="...") -->
-            <video playsinline loop preload="metadata"
-              poster="https://images.unsplash.com/photo-1550639525-c97d455acf70?q=80&w=600&auto=format&fit=crop">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn"></div>
-          </div>
-          <div class="inspire-product">
-            <img class="inspire-thumb"
-              src="https://images.unsplash.com/photo-1550639525-c97d455acf70?q=80&w=200&auto=format&fit=crop" alt="Bea Blazer Dress In Noir">
-            <div class="inspire-info">
-              <div class="inspire-name">Bea Blazer Dress In Noir</div>
-              <div class="inspire-price">$379.00</div>
-              <a href="#" class="inspire-link">Choose options</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Video Card 5 -->
-        <div class="inspire-card">
-          <div class="inspire-video-wrap">
-            <!-- 👇 Apni video ka link yahan daalo (src="...") -->
-            <video playsinline loop preload="metadata"
-              poster="https://images.unsplash.com/photo-1502716115624-b56ef31409f5?q=80&w=600&auto=format&fit=crop">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn"></div>
-          </div>
-          <div class="inspire-product">
-            <img class="inspire-thumb"
-              src="https://images.unsplash.com/photo-1502716115624-b56ef31409f5?q=80&w=200&auto=format&fit=crop" alt="Margot Satin Dress">
-            <div class="inspire-info">
-              <div class="inspire-name">Margot Satin Dress</div>
-              <div class="inspire-price">$299.00</div>
-              <a href="#" class="inspire-link">Choose options</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <div class="nav-arrow-inspire right" id="inspire-next"><svg viewBox="0 0 24 24">
+        </svg></button>
+      <div class="inspire-carousel" id="inspire-carousel"><p><a href="shop-all.html">Explore the collection</a></p></div>
+      <button type="button" class="nav-arrow-inspire right" id="inspire-next" aria-label="Next items"><svg viewBox="0 0 24 24">
           <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
-        </svg></div>
+        </svg></button>
     </div>
   </div>
 
@@ -462,7 +289,7 @@
   <div class="duo-section">
     <div class="duo-card duo-one">
       <h2 class="duo-title">UNFORGETTABLE</h2>
-      <p class="duo-text">Make a mark on all with the &rsquo;24 Collection.</p>
+      <p class="duo-text">Statement totes for the days you make your own.</p>
       <a class="btn-duo" href="shop-all.html?style=Tote">SHOP NOW</a>
     </div>
     <div class="duo-card duo-two">
@@ -481,48 +308,32 @@
       <button class="standout-tab" data-tab="clutches">Clutches</button>
     </div>
     <div class="featured-carousel-container">
-      <div class="nav-arrow-featured left" id="standout-prev"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-featured left" id="standout-prev" aria-label="Previous items"><svg viewBox="0 0 24 24">
           <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z" />
-        </svg></div>
+        </svg></button>
       <div class="featured-carousel standout-panel active" data-panel="top-handle"></div>
       <div class="featured-carousel standout-panel" data-panel="shoulder"></div>
       <div class="featured-carousel standout-panel" data-panel="clutches"></div>
-      <div class="nav-arrow-featured right" id="standout-next"><svg viewBox="0 0 24 24">
+      <button type="button" class="nav-arrow-featured right" id="standout-next" aria-label="Next items"><svg viewBox="0 0 24 24">
           <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" />
-        </svg></div>
+        </svg></button>
     </div>
   </div>
 
-  <!-- TESTIMONIAL SECTION -->
-  <div class="testi-section">
+  <!-- Editorial quote slider; sample content, not verified endorsements. -->
+  <section class="testi-section" aria-label="Editorial quote slider">
+    <p class="quote-preview-note">TEMPLATE PREVIEW · SAMPLE QUOTES, NOT VERIFIED PRESS ENDORSEMENTS</p>
     <div class="testi-wrap">
-      <button class="testi-arrow" id="testi-prev" aria-label="Previous"><svg viewBox="0 0 24 24">
-          <path d="M15 18l-6-6 6-6" />
-        </svg></button>
-      <div class="testi-track" id="testi-track">
-        <div class="testi-slide active">
-          <div class="testi-logo">Fast Company</div>
-          <p class="testi-quote">&ldquo;We&rsquo;re confident that this store will be the next big thing in its industry, and that its products will be timeless.&rdquo;</p>
-        </div>
-        <div class="testi-slide">
-          <div class="testi-logo">Vogue</div>
-          <p class="testi-quote">&ldquo;Effortless silhouettes and luxe fabrics make every piece a wardrobe essential worth investing in.&rdquo;</p>
-        </div>
-        <div class="testi-slide">
-          <div class="testi-logo">Elle</div>
-          <p class="testi-quote">&ldquo;A brand that understands modern elegance and delivers it with confidence, season after season.&rdquo;</p>
-        </div>
+      <button class="testi-arrow" id="testi-prev" type="button" aria-label="Previous quote"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="testi-track" id="testi-track" aria-live="polite">
+        <div class="testi-slide active"><div class="testi-logo">Fast Company</div><p class="testi-quote">&ldquo;We&rsquo;re confident that this store will be the next big thing in its industry, and that its products will be timeless.&rdquo;</p></div>
+        <div class="testi-slide" hidden><div class="testi-logo">Vogue</div><p class="testi-quote">&ldquo;Effortless silhouettes and luxe fabrics make every piece a wardrobe essential worth investing in.&rdquo;</p></div>
+        <div class="testi-slide" hidden><div class="testi-logo">Elle</div><p class="testi-quote">&ldquo;A brand that understands modern elegance and delivers it with confidence, season after season.&rdquo;</p></div>
       </div>
-      <button class="testi-arrow" id="testi-next" aria-label="Next"><svg viewBox="0 0 24 24">
-          <path d="M9 18l6-6-6-6" />
-        </svg></button>
+      <button class="testi-arrow" id="testi-next" type="button" aria-label="Next quote"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
     </div>
-    <div class="testi-dots" id="testi-dots">
-      <button class="testi-dot active" aria-label="Slide 1"></button>
-      <button class="testi-dot" aria-label="Slide 2"></button>
-      <button class="testi-dot" aria-label="Slide 3"></button>
-    </div>
-  </div>
+    <div class="testi-dots"><button class="testi-dot active" aria-label="Quote 1" aria-pressed="true"></button><button class="testi-dot" aria-label="Quote 2" aria-pressed="false"></button><button class="testi-dot" aria-label="Quote 3" aria-pressed="false"></button></div>
+  </section>
 
   <!-- CITY EDIT BANNER -->
   <div class="city-section">
@@ -540,23 +351,23 @@
     <div class="imgmarquee-track">
     <div class="imgmarquee-group">
       <span class="imgmarquee-text">Get them before they&rsquo;re gone</span>
-      <img class="imgmarquee-img" src="images/product-12-front.png" alt="Red Textured Dome Bag">
-      <span class="imgmarquee-text">End of season sale</span>
-      <img class="imgmarquee-img" src="images/product-26-front.png" alt="Silver Crystal Crescent Bag">
+      <img class="imgmarquee-img" src="images/product-12-front.avif" alt="Red Textured Dome Bag">
+      <span class="imgmarquee-text">Everyday companions</span>
+      <img class="imgmarquee-img" src="images/product-26-front.avif" alt="Silver Crystal Crescent Bag">
       <span class="imgmarquee-text">Get them before they&rsquo;re gone</span>
-      <img class="imgmarquee-img" src="images/product-37-front.png" alt="Midnight Floral Shoulder Bag">
-      <span class="imgmarquee-text">End of season sale</span>
-      <img class="imgmarquee-img" src="images/product-48-front.png" alt="Ivory Pearl Box Clutch">
+      <img class="imgmarquee-img" src="images/product-37-front.avif" alt="Midnight Floral Shoulder Bag">
+      <span class="imgmarquee-text">Everyday companions</span>
+      <img class="imgmarquee-img" src="images/product-48-front.avif" alt="Ivory Pearl Box Clutch">
     </div>
     <div class="imgmarquee-group" aria-hidden="true">
       <span class="imgmarquee-text">Get them before they&rsquo;re gone</span>
-      <img class="imgmarquee-img" src="images/product-12-front.png" alt="">
-      <span class="imgmarquee-text">End of season sale</span>
-      <img class="imgmarquee-img" src="images/product-26-front.png" alt="">
+      <img class="imgmarquee-img" src="images/product-12-front.avif" alt="">
+      <span class="imgmarquee-text">Everyday companions</span>
+      <img class="imgmarquee-img" src="images/product-26-front.avif" alt="">
       <span class="imgmarquee-text">Get them before they&rsquo;re gone</span>
-      <img class="imgmarquee-img" src="images/product-37-front.png" alt="">
-      <span class="imgmarquee-text">End of season sale</span>
-      <img class="imgmarquee-img" src="images/product-48-front.png" alt="">
+      <img class="imgmarquee-img" src="images/product-37-front.avif" alt="">
+      <span class="imgmarquee-text">Everyday companions</span>
+      <img class="imgmarquee-img" src="images/product-48-front.avif" alt="">
     </div>
     </div>
   </div>
@@ -567,16 +378,16 @@
       <div class="about-label">About Roset</div>
       <h2 class="about-heading">A little detail can change the whole look.</h2>
       <p class="about-copy">At Roset, we bring together everyday companions and occasion pieces chosen for expressive textures, considered details and effortless style. Find a favourite for wherever the day takes you.</p>
-      <a class="btn-about" href="shop-all.html">Explore the collection</a>
+      <a class="btn-about" href="about.html">Discover our story</a>
     </div>
     <img class="about-img"
-      src="images/about-roset-tan-ring-bag.png"
+      src="images/about-roset-tan-ring-bag.avif"
       alt="Model carrying a tan ring-handle bag outside a sunlit cafe">
   </div>
 
   <!-- VIDEO BANNER -->
   <div class="vidbanner">
-    <img class="vidbanner-video" src="images/our-story-bag-banner.png" alt="Taupe pebbled shoulder bag with gold-tone hardware">
+    <img class="vidbanner-video" src="images/our-story-bag-banner.avif" alt="Taupe pebbled shoulder bag with gold-tone hardware">
     <div class="vidbanner-overlay"></div>
     <div class="vidbanner-content">
       <div class="vidbanner-marquee">
@@ -595,7 +406,7 @@
       </div>
         </div>
       </div>
-      <button class="btn-story">OUR STORY</button>
+      <a class="btn-story" href="about.html">OUR STORY</a>
     </div>
   </div>
 
@@ -603,91 +414,34 @@
   <div class="features-strip">
     <div class="feature-item">
       <svg class="feature-icon" viewBox="0 0 24 24"><rect x="2" y="6" width="12" height="9" rx="1"/><path d="M14 9h4l3 3v3h-7z"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg>
-      <div class="feature-title">Easy returns</div>
-      <div class="feature-text">Your exchange ships out as soon as you email us.</div>
+      <div class="feature-title">Bag care</div>
+      <div class="feature-text">Store thoughtfully and follow material-specific care guidance.</div>
     </div>
     <div class="feature-item">
       <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M4.5 7.5h15M4.5 16.5h15"/></svg>
-      <div class="feature-title">Worldwide shipping</div>
-      <div class="feature-text">Receive your order around 3-5 days after shipment</div>
+      <div class="feature-title">Delivery information</div>
+      <div class="feature-text"><a href="shipping.html">Read our delivery information</a></div>
     </div>
     <div class="feature-item">
       <svg class="feature-icon" viewBox="0 0 24 24"><path d="M12 3l3 3h4v4l-3 3 3 3v4h-4l-3 3-3-3H5v-4l3-3-3-3V6h4z"/><path d="M12 9l1.5 1.5L12 15l-1.5-4.5z"/></svg>
-      <div class="feature-title">Atelier grade</div>
-      <div class="feature-text">Made with love, using high-quality premium materials</div>
+      <div class="feature-title">Explore the details</div>
+      <div class="feature-text">Browse product photos and design details before choosing.</div>
     </div>
     <div class="feature-item">
       <svg class="feature-icon" viewBox="0 0 24 24"><path d="M6 3h11v14l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z"/><path d="M12 7v6M10 9h4M10 11h4"/></svg>
-      <div class="feature-title">Buy now, pay later</div>
-      <div class="feature-text">Instalments with 0% interest and no extra charges through Shop Pay</div>
+      <div class="feature-title">Questions?</div>
+      <div class="feature-text"><a href="faq.html">Visit our frequently asked questions</a></div>
     </div>
   </div>
 
   <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <div class="footer-logo">ROSET</div>
-        <p class="footer-note">All product content for the theme demo was kindly provided by <a href="#">BOSKEMPER</a>.</p>
-      </div>
-
-      <div class="footer-links">
-        <div class="footer-col">
-          <div class="footer-col-title">The Company</div>
-          <a href="#">About us</a>
-          <a href="#">Journal</a>
-          <a href="#">Stockists</a>
-          <a href="#">Fit Guide</a>
-          <a href="#">FAQ</a>
-          <a href="#">Theme</a>
-        </div>
-        <div class="footer-col">
-          <div class="footer-col-title">Shop Collections</div>
-          <a href="#">The City Edit</a>
-          <a href="#">Spring 2024</a>
-          <a href="#">The Resort Collection</a>
-          <a href="#">All Clothing</a>
-        </div>
-      </div>
-
-      <div class="footer-news">
-        <h3 class="footer-news-title">Sign up and save on your first order</h3>
-        <div class="footer-form-row">
-          <input class="footer-input" type="text" placeholder="First name">
-          <input class="footer-input" type="text" placeholder="Last name">
-        </div>
-        <div class="footer-email-wrap">
-          <input class="footer-input" type="email" placeholder="Your email">
-          <button class="footer-subscribe" type="button">Subscribe</button>
-        </div>
-        <div class="footer-social">
-          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-1.6 19.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.7a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.2-4.5 4.4 0 .9.3 1.800.7 2.300.1.1.1.2.1.3l-.3 1.200c0 .2-.2.2-.4.1-1.300-.6-2.100-2.500-2.100-4 0-3.300 2.400-6.300 6.900-6.300 3.600 0 6.400 2.600 6.400 6 0 3.600-2.300 6.500-5.400 6.500-1.100 0-2.100-.6-2.400-1.200l-.7 2.500c-.2.900-.9 2-1.300 2.700A10 10 0 1 0 12 2z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.2a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .8.1V9.300a6 6 0 1 0 5.200 5.900V8.800a7.300 7.300 0 0 0 4.200 1.300V6.900a4.300 4.300 0 0 1-4.200-4.900z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="M5.200 3.500C7.700 5.400 10.400 9.200 12 11.200c1.600-2 4.300-5.800 6.800-7.700 1.800-1.400 4.700-2.400 4.700 1 0 .7-.4 5.700-.6 6.500-.8 2.800-3.600 3.500-6.100 3.100 4.400.7 5.500 3.200 3.100 5.700-4.600 4.700-6.600-1.200-7.100-2.700-.1-.3-.1-.4-.1-.3 0-.1 0 0-.1.3-.5 1.500-2.500 7.400-7.100 2.700-2.400-2.500-1.300-5 3.100-5.700-2.500.4-5.300-.3-6.100-3.100C1.900 10.200 1.500 5.200 1.500 4.500c0-3.400 2.900-2.400 4.700-1z"/></svg>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div>
-        <div class="footer-currency"><span class="flag-ca"></span> Canada (CAD $) &#8964;</div>
-        <div class="footer-copy">
-          Copyright &copy; 2026, ROSET. All rights reserved. See our <a href="#">terms of use</a> and <a href="#">privacy notice</a>.<br>
-          Powered by Shopify
-        </div>
-      </div>
-      <div class="pay-icons">
-        <span class="pay-icon pay-visa">VISA</span>
-        <span class="pay-icon pay-mc"></span>
-        <span class="pay-icon pay-amex">AMEX</span>
-        <span class="pay-icon pay-pp">PayPal</span>
-        <span class="pay-icon pay-diners">Diners</span>
-        <span class="pay-icon pay-disc">DISC</span>
-      </div>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="footer-top"><div class="footer-brand"><div class="footer-logo">ROSET</div><p class="footer-note">Everyday companions. Occasion favourites.<br>Discover a bag that feels like you.</p></div><div class="footer-links"><div class="footer-col"><div class="footer-col-title">Roset & Customer Care</div><a href="about.html">About Roset</a><a href="blog.html">Bag journal</a>
+<a href="contact.html">Contact Us</a>
+<a href="faq.html">FAQs</a>
+<a href="shipping.html">Shipping &amp; Delivery</a>
+<a href="returns.html">Returns &amp; Exchange</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms &amp; Conditions</a></div><div class="footer-col"><div class="footer-col-title">The Collection</div><a href="shop-all.html">Shop all bags</a><a href="shop-all.html?style=Tote">Totes</a><a href="shop-all.html?style=Shoulder%20bag">Shoulder bags</a><a href="shop-all.html?style=Crossbody">Crossbody bags</a><a href="shop-all.html?style=Clutch">Clutches</a></div></div><div class="footer-news"><h3 class="footer-news-title">Find your next favourite.</h3><p class="footer-note">From everyday textures to evening sparkle, explore the Roset collection.</p><a href="shop-all.html">Explore all bags &rarr;</a></div></div><div class="footer-bottom"><div><div class="footer-currency"><span class="flag-pk"></span> Pakistan (PKR)</div><div class="footer-copy">Copyright &copy; 2026, ROSET. <a href="terms.html">Terms & Conditions</a> &middot; <a href="privacy.html">Privacy Policy</a></div></div></div></footer>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -704,18 +458,6 @@
           v.replaceWith(img);
         }
       });
-
-      // Mobile hamburger menu
-      const menuToggle = document.getElementById('menu-toggle');
-      const navLinks = document.getElementById('nav-links');
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener('click', () => {
-          navLinks.classList.toggle('open');
-        });
-        navLinks.querySelectorAll('a').forEach(a => {
-          a.addEventListener('click', () => navLinks.classList.remove('open'));
-        });
-      }
 
       const setupCarousel = (carouselId, prevBtnId, nextBtnId) => {
         const carousel = document.getElementById(carouselId);
@@ -743,23 +485,6 @@
       setupCarousel('featured-carousel', 'featured-prev', 'featured-next');
       setupCarousel('inspire-carousel', 'inspire-prev', 'inspire-next');
 
-      // Testimonial slider
-      const testiSlides = document.querySelectorAll('.testi-slide');
-      const testiDots = document.querySelectorAll('.testi-dot');
-      let testiIndex = 0;
-      const showTesti = (i) => {
-        testiIndex = (i + testiSlides.length) % testiSlides.length;
-        testiSlides.forEach((sl, n) => sl.classList.toggle('active', n === testiIndex));
-        testiDots.forEach((d, n) => d.classList.toggle('active', n === testiIndex));
-      };
-      const tPrev = document.getElementById('testi-prev');
-      const tNext = document.getElementById('testi-next');
-      if (tPrev && tNext) {
-        tPrev.addEventListener('click', () => showTesti(testiIndex - 1));
-        tNext.addEventListener('click', () => showTesti(testiIndex + 1));
-      }
-      testiDots.forEach((d, n) => d.addEventListener('click', () => showTesti(n)));
-
       // Standout Pieces: tabs + shared arrows
       const standoutTabs = document.querySelectorAll('.standout-tab');
       const standoutPanels = document.querySelectorAll('.standout-panel');
@@ -777,7 +502,7 @@
       });
       const standoutScroll = (dir) => {
         const panel = activePanel();
-        if (!panel) return;
+        if (!panel || !panel.firstElementChild) return;
         const card = panel.firstElementChild;
         const gap = parseFloat(getComputedStyle(panel).columnGap) || 24;
         panel.scrollBy({left: dir * (card.offsetWidth + gap), behavior: 'smooth'});
@@ -786,28 +511,6 @@
         standoutPrev.addEventListener('click', () => standoutScroll(-1));
         standoutNext.addEventListener('click', () => standoutScroll(1));
       }
-
-      // Get Inspired: click to play / pause video cards
-      const inspireWraps = document.querySelectorAll('.inspire-video-wrap');
-      inspireWraps.forEach(wrap => {
-        const video = wrap.querySelector('video');
-        if (!video) return;
-        wrap.addEventListener('click', () => {
-          if (video.paused) {
-            inspireWraps.forEach(w => {
-              const v = w.querySelector('video');
-              if (v && v !== video) { v.pause(); w.classList.remove('playing'); }
-            });
-            const p = video.play();
-            if (p && p.catch) p.catch(() => {});
-            wrap.classList.add('playing');
-          } else {
-            video.pause();
-            wrap.classList.remove('playing');
-          }
-        });
-        video.addEventListener('ended', () => wrap.classList.remove('playing'));
-      });
 
       // Recreate Look Slider Logic
       const recTrack = document.getElementById('recreate-track');
@@ -857,16 +560,21 @@
       }
     });
   </script>
-<script src="bag-sliders.js"></script>
-<script src="hero-slider.js"></script>
-<script src="hero-bag-card.js"></script>
-<script src="catalog.js"></script>
-<script src="category-cards.js"></script>
-<script src="category-slider.js"></script>
-  <script src="cart.js"></script>
+<script src="js/bag-sliders.js"></script>
+<script src="js/hero-slider.js"></script>
+<script src="js/hero-bag-card.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/category-cards.js"></script>
+<script src="js/category-slider.js"></script>
+  <script src="js/cart.js"></script>
 <script>
   readCatalog().then(products => {
     initializeCart(products);
+    document.querySelectorAll('.recreate-card').forEach(card => {
+      const id = new URL(card.querySelector('.btn-choose').href).searchParams.get('id');
+      const product = products.find(item => item.id === id);
+      if (product) card.querySelector('.recreate-card-price').textContent = displayPrice(product.price);
+    });
     const createCatalogBagCard = product => {
       const card = document.createElement('article');
       card.className = 'featured-product-card';
@@ -1037,6 +745,9 @@
     }
   }).catch(() => { /* The original home cards remain available offline. */ });
 </script>
+<script src="js/home-inspiration.js"></script>
+<script src="js/editorial-slider.js"></script>
+<script src="js/site-ui.js"></script>
 </body>
 
 </html>

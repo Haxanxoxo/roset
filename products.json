@@ -2,13 +2,13 @@
   {
     "id": "product-1",
     "name": "Cream & Cognac Crescent Bag",
-    "price": 0,
-    "description": "Cream panels curve around a tapered cognac centre. Rounded handles echo the crescent shape, with a zip tucked along the inner curve.",
+    "price": 4999,
+    "description": "Cream panels curve around a tapered cognac centre. Rounded handles echo the crescent shape, with a zip tucked along the inner curve. Crescent with a wide base and a curved top opening.",
     "collection": "Handbags",
     "images": [
-      "images/cream-cognac-bag.png",
-      "images/cream-cognac-side.png",
-      "images/cream-cognac-back.png"
+      "images/cream-cognac-bag.avif",
+      "images/cream-cognac-side.avif",
+      "images/cream-cognac-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -34,18 +34,20 @@
       "brown2-bag",
       "product-26",
       "white2-bag"
-    ]
+    ],
+    "seoTitle": "Cream & Cognac Crescent Bag in Pakistan | Roset",
+    "seoDescription": "Cream panels curve around a tapered cognac centre. Rounded handles echo the crescent shape, with a zip tucked along the inner curve."
   },
   {
     "id": "product-2",
     "name": "Taupe Monogram Flap Bag",
-    "price": 0,
-    "description": "A small gold-tone emblem sits at the centre of the taupe textured flap. A single arched handle follows the rounded outline.",
+    "price": 5500,
+    "description": "A small gold-tone emblem sits at the centre of the taupe textured flap. A single arched handle follows the rounded outline. Rounded flap over a straight-sided base.",
     "collection": "Handbags",
     "images": [
-      "images/product-2-front.png",
-      "images/product-2-side.png",
-      "images/product-2-back.png"
+      "images/product-2-front.avif",
+      "images/product-2-side.avif",
+      "images/product-2-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -68,18 +70,20 @@
       "product-3",
       "product-14",
       "product-45"
-    ]
+    ],
+    "seoTitle": "Taupe Monogram Flap Bag in Pakistan | Roset",
+    "seoDescription": "A small gold-tone emblem sits at the centre of the taupe textured flap. A single arched handle follows the rounded outline."
   },
   {
     "id": "product-3",
     "name": "Silver Monogram Flap Bag",
-    "price": 0,
-    "description": "A silver textured flap meets a gold-tone emblem, picking up the warm metal fittings at the handle.",
+    "price": 5500,
+    "description": "A silver textured flap meets a gold-tone emblem, picking up the warm metal fittings at the handle. Rounded rectangular body with a narrow side profile.",
     "collection": "Handbags",
     "images": [
-      "images/product-3-front.png",
-      "images/product-3-side.png",
-      "images/product-3-back.png"
+      "images/product-3-front.avif",
+      "images/product-3-side.avif",
+      "images/product-3-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -102,19 +106,21 @@
       "product-2",
       "product-25",
       "product-27"
-    ]
+    ],
+    "seoTitle": "Silver Monogram Flap Bag in Pakistan | Roset",
+    "seoDescription": "A silver textured flap meets a gold-tone emblem, picking up the warm metal fittings at the handle."
   },
   {
     "id": "product-4",
     "name": "Camel Charm Tote",
-    "price": 0,
-    "description": "Two long handles rise from the camel body, with a decorative charm hanging to one side. The plain back shows the outline of the tote.",
+    "price": 4999,
+    "description": "Two long handles rise from the camel body, with a decorative charm hanging to one side. The plain back shows the outline of the tote. Wide top with a gently tapered base.",
     "collection": "Handbags",
     "images": [
-      "images/product-4-front.png",
-      "images/product-4-side.png",
-      "images/product-4-back.png",
-      "images/product-4-top.png"
+      "images/product-4-front.avif",
+      "images/product-4-side.avif",
+      "images/product-4-back.avif",
+      "images/product-4-top.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -138,19 +144,21 @@
       "product-57",
       "product-5",
       "product-6"
-    ]
+    ],
+    "seoTitle": "Camel Charm Tote in Pakistan | Roset",
+    "seoDescription": "Two long handles rise from the camel body, with a decorative charm hanging to one side. The plain back shows the outline of the tote."
   },
   {
     "id": "product-5",
     "name": "Cognac Panel Tote",
     "price": 0,
-    "description": "Curved panels in two cognac tones sweep across the front. The back keeps the same clean rectangular outline.",
+    "description": "Curved panels in two cognac tones sweep across the front. The back keeps the same clean rectangular outline. Straight top edge and a broad, flat base.",
     "collection": "Handbags",
     "images": [
-      "images/product-5-front.png",
-      "images/product-5-side.png",
-      "images/product-5-back.png",
-      "images/product-5-top.png"
+      "images/product-5-front.avif",
+      "images/product-5-side.avif",
+      "images/product-5-back.avif",
+      "images/product-5-top.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -174,19 +182,21 @@
       "product-4",
       "product-6",
       "product-16"
-    ]
+    ],
+    "seoTitle": "Cognac Panel Tote in Pakistan | Roset",
+    "seoDescription": "Curved panels in two cognac tones sweep across the front. The back keeps the same clean rectangular outline."
   },
   {
     "id": "product-6",
     "name": "Black & Tan Trim Tote",
-    "price": 0,
-    "description": "Tan handles and a matching front tab stand out against the dark body. A small hanging detail sits beside the handle.",
+    "price": 4999,
+    "description": "Tan handles and a matching front tab stand out against the dark body. A small hanging detail sits beside the handle. Upright tote with gusseted sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-6-front.png",
-      "images/product-6-side.png",
-      "images/product-6-back.png",
-      "images/product-6-other-side.png"
+      "images/product-6-front.avif",
+      "images/product-6-side.avif",
+      "images/product-6-back.avif",
+      "images/product-6-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -211,19 +221,21 @@
       "product-24",
       "product-4",
       "product-5"
-    ]
+    ],
+    "seoTitle": "Black & Tan Trim Tote in Pakistan | Roset",
+    "seoDescription": "Tan handles and a matching front tab stand out against the dark body. A small hanging detail sits beside the handle."
   },
   {
     "id": "product-7",
     "name": "Tan Ring Handle Bag",
-    "price": 0,
-    "description": "An oval cutout forms the handle of this tan bag. The rounded lower corners draw in beneath it.",
+    "price": 4999,
+    "description": "An oval cutout forms the handle of this tan bag. The rounded lower corners draw in beneath it. Curved sides taper towards the base.",
     "collection": "Handbags",
     "images": [
-      "images/product-7-front.png",
-      "images/product-7-side.png",
-      "images/product-7-back.png",
-      "images/product-7-other-side.png"
+      "images/product-7-front.avif",
+      "images/product-7-side.avif",
+      "images/product-7-back.avif",
+      "images/product-7-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -247,19 +259,21 @@
       "product-8",
       "product-15",
       "product-9"
-    ]
+    ],
+    "seoTitle": "Tan Ring Handle Bag in Pakistan | Roset",
+    "seoDescription": "An oval cutout forms the handle of this tan bag. The rounded lower corners draw in beneath it."
   },
   {
     "id": "product-8",
     "name": "Espresso Ring Handle Bag",
-    "price": 0,
-    "description": "Deep espresso panels surround an oval ring handle. The slim back panel keeps the curved outline visible.",
+    "price": 4999,
+    "description": "Deep espresso panels surround an oval ring handle. The slim back panel keeps the curved outline visible. Wide shoulders and a tapered base.",
     "collection": "Handbags",
     "images": [
-      "images/product-8-front.png",
-      "images/product-8-side.png",
-      "images/product-8-back.png",
-      "images/product-8-other-side.png"
+      "images/product-8-front.avif",
+      "images/product-8-side.avif",
+      "images/product-8-back.avif",
+      "images/product-8-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -283,19 +297,21 @@
       "product-7",
       "product-9",
       "product-30"
-    ]
+    ],
+    "seoTitle": "Espresso Ring Handle Bag in Pakistan | Roset",
+    "seoDescription": "Deep espresso panels surround an oval ring handle. The slim back panel keeps the curved outline visible."
   },
   {
     "id": "product-9",
     "name": "Olive Ring Handle Bag",
-    "price": 0,
-    "description": "Olive panels frame a rounded cutout handle. Metal side fittings stand out against the muted green.",
+    "price": 4999,
+    "description": "Olive panels frame a rounded cutout handle. Metal side fittings stand out against the muted green. Curved upper edge and gently tapered body.",
     "collection": "Handbags",
     "images": [
-      "images/product-9-front.png",
-      "images/product-9-side.png",
-      "images/product-9-back.png",
-      "images/product-9-other-side.png"
+      "images/product-9-front.avif",
+      "images/product-9-side.avif",
+      "images/product-9-back.avif",
+      "images/product-9-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -319,19 +335,21 @@
       "product-7",
       "product-8",
       "product-30"
-    ]
+    ],
+    "seoTitle": "Olive Ring Handle Bag in Pakistan | Roset",
+    "seoDescription": "Olive panels frame a rounded cutout handle. Metal side fittings stand out against the muted green."
   },
   {
     "id": "product-10",
     "name": "Black Crystal Teardrop Bag",
-    "price": 0,
-    "description": "A band of dark sparkling stones follows the V beneath the cutout handle. The back has a horizontal zip pocket.",
+    "price": 13500,
+    "description": "A band of dark sparkling stones follows the V beneath the cutout handle. The back has a horizontal zip pocket. Teardrop outline above a flat base.",
     "collection": "Handbags",
     "images": [
-      "images/product-10-front.png",
-      "images/product-10-side.png",
-      "images/product-10-back.png",
-      "images/product-10-other-side.png"
+      "images/product-10-front.avif",
+      "images/product-10-side.avif",
+      "images/product-10-back.avif",
+      "images/product-10-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -355,19 +373,21 @@
       "product-28",
       "product-13",
       "product-14"
-    ]
+    ],
+    "seoTitle": "Black Crystal Teardrop Bag in Pakistan | Roset",
+    "seoDescription": "A band of dark sparkling stones follows the V beneath the cutout handle. The back has a horizontal zip pocket."
   },
   {
     "id": "product-11",
     "name": "Lilac Check Top Handle",
-    "price": 0,
-    "description": "Alternating lilac and pale grey squares cover the front and back, framed by lavender side panels.",
+    "price": 7999,
+    "description": "Alternating lilac and pale grey squares cover the front and back, framed by lavender side panels. Rectangular body with folded side gussets.",
     "collection": "Handbags",
     "images": [
-      "images/product-11-front.png",
-      "images/product-11-side.png",
-      "images/product-11-back.png",
-      "images/product-11-other-side.png"
+      "images/product-11-front.avif",
+      "images/product-11-side.avif",
+      "images/product-11-back.avif",
+      "images/product-11-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -391,19 +411,21 @@
       "product-20",
       "product-2",
       "product-3"
-    ]
+    ],
+    "seoTitle": "Lilac Check Top Handle in Pakistan | Roset",
+    "seoDescription": "Alternating lilac and pale grey squares cover the front and back, framed by lavender side panels."
   },
   {
     "id": "product-12",
     "name": "Red Textured Dome Bag",
-    "price": 0,
-    "description": "A vivid red dome rises above a straight base. Small textured rows follow the curved sides and a gold-tone zip traces the top.",
+    "price": 5500,
+    "description": "A vivid red dome rises above a straight base. Small textured rows follow the curved sides and a gold-tone zip traces the top. Domed profile with a flat base.",
     "collection": "Handbags",
     "images": [
-      "images/product-12-front.png",
-      "images/product-12-side.png",
-      "images/product-12-back.png",
-      "images/product-12-other-side.png"
+      "images/product-12-front.avif",
+      "images/product-12-side.avif",
+      "images/product-12-back.avif",
+      "images/product-12-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -427,19 +449,21 @@
       "product-15",
       "product-2",
       "product-3"
-    ]
+    ],
+    "seoTitle": "Red Textured Dome Bag in Pakistan | Roset",
+    "seoDescription": "A vivid red dome rises above a straight base. Small textured rows follow the curved sides and a gold-tone zip traces the top."
   },
   {
     "id": "product-13",
     "name": "Bronze Crystal Teardrop Bag",
-    "price": 0,
-    "description": "Bronze-toned panels frame a teardrop handle and a V of sparkling stones. The back includes a zip pocket.",
+    "price": 13500,
+    "description": "Bronze-toned panels frame a teardrop handle and a V of sparkling stones. The back includes a zip pocket. Rounded shoulders narrowing towards the handle.",
     "collection": "Handbags",
     "images": [
-      "images/product-13-front.png",
-      "images/product-13-side.png",
-      "images/product-13-back.png",
-      "images/product-13-other-side.png"
+      "images/product-13-front.avif",
+      "images/product-13-side.avif",
+      "images/product-13-back.avif",
+      "images/product-13-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -463,19 +487,21 @@
       "product-10",
       "product-28",
       "product-2"
-    ]
+    ],
+    "seoTitle": "Bronze Crystal Teardrop Bag in Pakistan | Roset",
+    "seoDescription": "Bronze-toned panels frame a teardrop handle and a V of sparkling stones. The back includes a zip pocket."
   },
   {
     "id": "product-14",
     "name": "Black Embossed Flap Bag",
-    "price": 0,
-    "description": "A dark embossed flap has a patterned upper panel and a gold-tone centre fitting. The short handle arches above it.",
+    "price": 5500,
+    "description": "A dark embossed flap has a patterned upper panel and a gold-tone centre fitting. The short handle arches above it. Structured rectangular body with a folded flap.",
     "collection": "Handbags",
     "images": [
-      "images/product-14-front.png",
-      "images/product-14-side.png",
-      "images/product-14-back.png",
-      "images/product-14-other-side.png"
+      "images/product-14-front.avif",
+      "images/product-14-side.avif",
+      "images/product-14-back.avif",
+      "images/product-14-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -499,19 +525,21 @@
       "product-10",
       "product-22",
       "product-28"
-    ]
+    ],
+    "seoTitle": "Black Embossed Flap Bag in Pakistan | Roset",
+    "seoDescription": "A dark embossed flap has a patterned upper panel and a gold-tone centre fitting. The short handle arches above it."
   },
   {
     "id": "product-15",
     "name": "Tan Stripe Barrel Bag",
-    "price": 0,
-    "description": "A red stripe runs vertically through the tan patterned body, crossing a brown horizontal band. The handles repeat the darker trim.",
+    "price": 5500,
+    "description": "A red stripe runs vertically through the tan patterned body, crossing a brown horizontal band. The handles repeat the darker trim. Barrel silhouette with rounded ends.",
     "collection": "Handbags",
     "images": [
-      "images/product-15-front.png",
-      "images/product-15-side.png",
-      "images/product-15-back.png",
-      "images/product-15-other-side.png"
+      "images/product-15-front.avif",
+      "images/product-15-side.avif",
+      "images/product-15-back.avif",
+      "images/product-15-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -536,18 +564,20 @@
       "product-7",
       "product-20",
       "product-22"
-    ]
+    ],
+    "seoTitle": "Tan Stripe Barrel Bag in Pakistan | Roset",
+    "seoDescription": "A red stripe runs vertically through the tan patterned body, crossing a brown horizontal band. The handles repeat the darker trim."
   },
   {
     "id": "product-16",
     "name": "Sand Patterned Shoulder Tote",
-    "price": 0,
-    "description": "A repeating sand-coloured pattern covers the front, with slim shoulder handles and a hanging trim detail.",
+    "price": 5100,
+    "description": "A repeating sand-coloured pattern covers the front, with slim shoulder handles and a hanging trim detail. Wide shoulder tote with a tapered side profile.",
     "collection": "Handbags",
     "images": [
-      "images/product-16-front.png",
-      "images/product-16-side.png",
-      "images/product-16-back.png"
+      "images/product-16-front.avif",
+      "images/product-16-side.avif",
+      "images/product-16-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -570,19 +600,21 @@
       "product-18",
       "green2-bag",
       "product-4"
-    ]
+    ],
+    "seoTitle": "Sand Patterned Shoulder Tote in Pakistan | Roset",
+    "seoDescription": "A repeating sand-coloured pattern covers the front, with slim shoulder handles and a hanging trim detail."
   },
   {
     "id": "product-17",
     "name": "Blue Motif Mini Tote",
-    "price": 0,
-    "description": "Small pale motifs scatter across a blue rectangular body. Brown handles, corner trim and a hanging tag frame the print.",
+    "price": 5100,
+    "description": "Small pale motifs scatter across a blue rectangular body. Brown handles, corner trim and a hanging tag frame the print. Box-shaped mini tote with gusseted ends.",
     "collection": "Handbags",
     "images": [
-      "images/product-17-front.png",
-      "images/product-17-side.png",
-      "images/product-17-back.png",
-      "images/product-17-other-side.png"
+      "images/product-17-front.avif",
+      "images/product-17-side.avif",
+      "images/product-17-back.avif",
+      "images/product-17-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -607,19 +639,21 @@
       "product-4",
       "product-5",
       "product-6"
-    ]
+    ],
+    "seoTitle": "Blue Motif Mini Tote in Pakistan | Roset",
+    "seoDescription": "Small pale motifs scatter across a blue rectangular body. Brown handles, corner trim and a hanging tag frame the print."
   },
   {
     "id": "product-18",
     "name": "Ivory Patterned Shoulder Tote",
-    "price": 0,
-    "description": "A pale repeating pattern covers the ivory front. Slim shoulder handles and a small contrasting hanging detail finish the top edge.",
+    "price": 5100,
+    "description": "A pale repeating pattern covers the ivory front. Slim shoulder handles and a small contrasting hanging detail finish the top edge. Broad rectangular tote with softly tapered sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-18-front.png",
-      "images/product-18-side.png",
-      "images/product-18-back.png",
-      "images/product-18-other-side.png"
+      "images/product-18-front.avif",
+      "images/product-18-side.avif",
+      "images/product-18-back.avif",
+      "images/product-18-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -643,18 +677,20 @@
       "product-16",
       "green2-bag",
       "product-4"
-    ]
+    ],
+    "seoTitle": "Ivory Patterned Shoulder Tote in Pakistan | Roset",
+    "seoDescription": "A pale repeating pattern covers the ivory front. Slim shoulder handles and a small contrasting hanging detail finish the top edge."
   },
   {
     "id": "product-19",
     "name": "Blush Frame Satchel",
-    "price": 0,
-    "description": "A pale frame sets off the blush front panel. Curved pink handles sit close to the top edge.",
+    "price": 6500,
+    "description": "A pale frame sets off the blush front panel. Curved pink handles sit close to the top edge. Structured rectangular body with folded side gussets.",
     "collection": "Handbags",
     "images": [
-      "images/product-19-front.png",
-      "images/product-19-side.png",
-      "images/product-19-back.png"
+      "images/product-19-front.avif",
+      "images/product-19-side.avif",
+      "images/product-19-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -678,19 +714,21 @@
       "product-32",
       "product-36",
       "product-33"
-    ]
+    ],
+    "seoTitle": "Blush Frame Satchel in Pakistan | Roset",
+    "seoDescription": "A pale frame sets off the blush front panel. Curved pink handles sit close to the top edge."
   },
   {
     "id": "product-20",
     "name": "Jewel Stripe Top Handle",
-    "price": 0,
-    "description": "Diagonal bands of purple, blue and gold cross the front and back. A small metal charm hangs beside the short handles.",
+    "price": 13500,
+    "description": "Diagonal bands of purple, blue and gold cross the front and back. A small metal charm hangs beside the short handles. Box-shaped body with a straight top edge.",
     "collection": "Handbags",
     "images": [
-      "images/product-20-front.png",
-      "images/product-20-side.png",
-      "images/product-20-back.png",
-      "images/product-20-other-side.png"
+      "images/product-20-front.avif",
+      "images/product-20-side.avif",
+      "images/product-20-back.avif",
+      "images/product-20-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -715,19 +753,21 @@
       "product-15",
       "product-11",
       "product-30"
-    ]
+    ],
+    "seoTitle": "Jewel Stripe Top Handle in Pakistan | Roset",
+    "seoDescription": "Diagonal bands of purple, blue and gold cross the front and back. A small metal charm hangs beside the short handles."
   },
   {
     "id": "product-21",
     "name": "Burgundy Shimmer Clutch",
-    "price": 0,
-    "description": "Burgundy and dark sparkling panels meet across a wide flap. A small metal fitting sits at the centre.",
+    "price": 13500,
+    "description": "Burgundy and dark sparkling panels meet across a wide flap. A small metal fitting sits at the centre. Wide folded clutch with a tapered side gusset.",
     "collection": "Handbags",
     "images": [
-      "images/product-21-front.png",
-      "images/product-21-side.png",
-      "images/product-21-back.png",
-      "images/product-21-other-side.png"
+      "images/product-21-front.avif",
+      "images/product-21-side.avif",
+      "images/product-21-back.avif",
+      "images/product-21-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -751,19 +791,21 @@
       "product-29",
       "product-38",
       "product-39"
-    ]
+    ],
+    "seoTitle": "Burgundy Shimmer Clutch in Pakistan | Roset",
+    "seoDescription": "Burgundy and dark sparkling panels meet across a wide flap. A small metal fitting sits at the centre."
   },
   {
     "id": "product-22",
     "name": "Black Shimmer Barrel Bag",
-    "price": 0,
-    "description": "Fine dark stones cover the barrel-shaped body. An arched handle curves above the gently rounded sides.",
+    "price": 13500,
+    "description": "Fine dark stones cover the barrel-shaped body. An arched handle curves above the gently rounded sides. Barrel profile with a broad front face.",
     "collection": "Handbags",
     "images": [
-      "images/product-22-front.png",
-      "images/product-22-side.png",
-      "images/product-22-back.png",
-      "images/product-22-other-side.png"
+      "images/product-22-front.avif",
+      "images/product-22-side.avif",
+      "images/product-22-back.avif",
+      "images/product-22-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -787,18 +829,20 @@
       "product-10",
       "product-14",
       "product-28"
-    ]
+    ],
+    "seoTitle": "Black Shimmer Barrel Bag in Pakistan | Roset",
+    "seoDescription": "Fine dark stones cover the barrel-shaped body. An arched handle curves above the gently rounded sides."
   },
   {
     "id": "product-23",
     "name": "Silver Crystal Mini Tote",
-    "price": 0,
-    "description": "Silver stones cover a rectangular mini tote. Pale handles and gold-tone fittings contrast with the silver surface.",
+    "price": 13500,
+    "description": "Silver stones cover a rectangular mini tote. Pale handles and gold-tone fittings contrast with the silver surface. Upright rectangular body with a gusseted side.",
     "collection": "Handbags",
     "images": [
-      "images/product-23-front.png",
-      "images/product-23-back.png",
-      "images/product-23-side.png"
+      "images/product-23-front.avif",
+      "images/product-23-back.avif",
+      "images/product-23-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -821,19 +865,21 @@
       "product-58",
       "product-24",
       "product-4"
-    ]
+    ],
+    "seoTitle": "Silver Crystal Mini Tote in Pakistan | Roset",
+    "seoDescription": "Silver stones cover a rectangular mini tote. Pale handles and gold-tone fittings contrast with the silver surface."
   },
   {
     "id": "product-24",
     "name": "Black Crystal Mini Tote",
-    "price": 0,
-    "description": "A tonal crystal pattern covers the dark body. Thick rounded handles and a dangling metal charm accent the top.",
+    "price": 12999,
+    "description": "A tonal crystal pattern covers the dark body. Thick rounded handles and a dangling metal charm accent the top. Compact rectangular tote with straight sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-24-front.png",
-      "images/product-24-side.png",
-      "images/product-24-back.png",
-      "images/product-24-other-side.png"
+      "images/product-24-front.avif",
+      "images/product-24-side.avif",
+      "images/product-24-back.avif",
+      "images/product-24-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -857,19 +903,21 @@
       "product-6",
       "product-23",
       "product-58"
-    ]
+    ],
+    "seoTitle": "Black Crystal Mini Tote in Pakistan | Roset",
+    "seoDescription": "A tonal crystal pattern covers the dark body. Thick rounded handles and a dangling metal charm accent the top."
   },
   {
     "id": "product-25",
     "name": "Silver Ribbed Top Handle",
     "price": 0,
-    "description": "Narrow horizontal rows run across the silver body. Rounded handles fasten through large circular fittings.",
+    "description": "Narrow horizontal rows run across the silver body. Rounded handles fasten through large circular fittings. Box-like side profile and flat base.",
     "collection": "Handbags",
     "images": [
-      "images/product-25-front.png",
-      "images/product-25-side.png",
-      "images/product-25-back.png",
-      "images/product-25-other-side.png"
+      "images/product-25-front.avif",
+      "images/product-25-side.avif",
+      "images/product-25-back.avif",
+      "images/product-25-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -893,19 +941,21 @@
       "product-3",
       "product-27",
       "product-2"
-    ]
+    ],
+    "seoTitle": "Silver Ribbed Top Handle in Pakistan | Roset",
+    "seoDescription": "Narrow horizontal rows run across the silver body. Rounded handles fasten through large circular fittings."
   },
   {
     "id": "product-26",
     "name": "Silver Crystal Crescent Bag",
-    "price": 0,
-    "description": "A curved shoulder handle follows the scoop at the top. Larger clear stones cover the crescent front, with finer sparkle on the reverse.",
+    "price": 7500,
+    "description": "A curved shoulder handle follows the scoop at the top. Larger clear stones cover the crescent front, with finer sparkle on the reverse. Crescent shape with a scooped top edge.",
     "collection": "Handbags",
     "images": [
-      "images/product-26-front.png",
-      "images/product-26-side.png",
-      "images/product-26-back.png",
-      "images/product-26-other-side.png"
+      "images/product-26-front.avif",
+      "images/product-26-side.avif",
+      "images/product-26-back.avif",
+      "images/product-26-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -929,18 +979,20 @@
       "product-1",
       "product-23",
       "product-58"
-    ]
+    ],
+    "seoTitle": "Silver Crystal Crescent Bag in Pakistan | Roset",
+    "seoDescription": "A curved shoulder handle follows the scoop at the top. Larger clear stones cover the crescent front, with finer sparkle on the reverse."
   },
   {
     "id": "product-27",
     "name": "Silver Gem Barrel Bag",
-    "price": 0,
-    "description": "A band of large faceted stones crosses the centre of a silver barrel bag. Smooth silver handle tabs frame it.",
+    "price": 9500,
+    "description": "A band of large faceted stones crosses the centre of a silver barrel bag. Smooth silver handle tabs frame it. Barrel silhouette with rounded ends.",
     "collection": "Handbags",
     "images": [
-      "images/product-27-front.png",
-      "images/product-27-side.png",
-      "images/product-27-back.png"
+      "images/product-27-front.avif",
+      "images/product-27-side.avif",
+      "images/product-27-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -963,19 +1015,21 @@
       "product-3",
       "product-25",
       "product-15"
-    ]
+    ],
+    "seoTitle": "Silver Gem Barrel Bag in Pakistan | Roset",
+    "seoDescription": "A band of large faceted stones crosses the centre of a silver barrel bag. Smooth silver handle tabs frame it."
   },
   {
     "id": "product-28",
     "name": "Black Grid Crystal Bag",
-    "price": 0,
-    "description": "A fine crystal grid frames a gold-tone V on the front. A short black handle attaches to the top corners.",
+    "price": 9500,
+    "description": "A fine crystal grid frames a gold-tone V on the front. A short black handle attaches to the top corners. Structured, slightly tapered body.",
     "collection": "Handbags",
     "images": [
-      "images/product-28-front.png",
-      "images/product-28-side.png",
-      "images/product-28-back.png",
-      "images/product-28-other-side.png"
+      "images/product-28-front.avif",
+      "images/product-28-side.avif",
+      "images/product-28-back.avif",
+      "images/product-28-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -999,19 +1053,21 @@
       "product-10",
       "product-14",
       "product-22"
-    ]
+    ],
+    "seoTitle": "Black Grid Crystal Bag in Pakistan | Roset",
+    "seoDescription": "A fine crystal grid frames a gold-tone V on the front. A short black handle attaches to the top corners."
   },
   {
     "id": "product-29",
     "name": "Silver Kiss Lock Clutch",
-    "price": 0,
-    "description": "Silver sparkle follows a curved metal frame with a kiss-lock clasp. The body widens below the opening.",
+    "price": 4999,
+    "description": "Silver sparkle follows a curved metal frame with a kiss-lock clasp. The body widens below the opening. Wide clutch with rounded bottom corners.",
     "collection": "Handbags",
     "images": [
-      "images/product-29-front.png",
-      "images/product-29-side.png",
-      "images/product-29-alternate.png",
-      "images/product-29-other-side.png"
+      "images/product-29-front.avif",
+      "images/product-29-side.avif",
+      "images/product-29-alternate.avif",
+      "images/product-29-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1035,18 +1091,20 @@
       "product-44",
       "product-46",
       "product-53"
-    ]
+    ],
+    "seoTitle": "Silver Kiss Lock Clutch in Pakistan | Roset",
+    "seoDescription": "Silver sparkle follows a curved metal frame with a kiss-lock clasp. The body widens below the opening."
   },
   {
     "id": "product-30",
     "name": "Amber Floral Ring Bag",
-    "price": 0,
-    "description": "Orange and yellow flowers spread across the fan-shaped front. A circular gold-tone handle sits above the floral panel.",
+    "price": 5500,
+    "description": "Orange and yellow flowers spread across the fan-shaped front. A circular gold-tone handle sits above the floral panel. Fan shape that widens towards the top.",
     "collection": "Handbags",
     "images": [
-      "images/product-30-front.png",
-      "images/product-30-side.png",
-      "images/product-30-back.png"
+      "images/product-30-front.avif",
+      "images/product-30-side.avif",
+      "images/product-30-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1070,19 +1128,21 @@
       "product-31",
       "product-7",
       "product-8"
-    ]
+    ],
+    "seoTitle": "Amber Floral Ring Bag in Pakistan | Roset",
+    "seoDescription": "Orange and yellow flowers spread across the fan-shaped front. A circular gold-tone handle sits above the floral panel."
   },
   {
     "id": "product-31",
     "name": "Pastel Floral Ring Bag",
-    "price": 0,
-    "description": "Pastel pink, lilac and yellow flowers fill a flared front panel. A pale back and circular handle complete the shape.",
+    "price": 5500,
+    "description": "Pastel pink, lilac and yellow flowers fill a flared front panel. A pale back and circular handle complete the shape. Fan-shaped body with a broad upper edge.",
     "collection": "Handbags",
     "images": [
-      "images/product-31-front.png",
-      "images/product-31-side.png",
-      "images/product-31-back.png",
-      "images/product-31-other-side.png"
+      "images/product-31-front.avif",
+      "images/product-31-side.avif",
+      "images/product-31-back.avif",
+      "images/product-31-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1107,18 +1167,20 @@
       "product-30",
       "product-7",
       "product-8"
-    ]
+    ],
+    "seoTitle": "Pastel Floral Ring Bag in Pakistan | Roset",
+    "seoDescription": "Pastel pink, lilac and yellow flowers fill a flared front panel. A pale back and circular handle complete the shape."
   },
   {
     "id": "product-32",
     "name": "Blush Colorblock Satchel",
-    "price": 0,
-    "description": "Taupe and blush sections meet on a curved flap above a cream panel. A horizontal zip pocket runs across the back.",
+    "price": 5200,
+    "description": "Taupe and blush sections meet on a curved flap above a cream panel. A horizontal zip pocket runs across the back. Structured rectangular satchel with side gussets.",
     "collection": "Handbags",
     "images": [
-      "images/product-32-front.png",
-      "images/product-32-side.png",
-      "images/product-32-back.png"
+      "images/product-32-front.avif",
+      "images/product-32-side.avif",
+      "images/product-32-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1143,18 +1205,20 @@
       "product-19",
       "product-33",
       "product-36"
-    ]
+    ],
+    "seoTitle": "Blush Colorblock Satchel in Pakistan | Roset",
+    "seoDescription": "Taupe and blush sections meet on a curved flap above a cream panel. A horizontal zip pocket runs across the back."
   },
   {
     "id": "product-33",
     "name": "Slate Colorblock Satchel",
-    "price": 0,
-    "description": "Slate and dark brown sections frame the front fitting above a tan panel. The back includes a zip pocket.",
+    "price": 5200,
+    "description": "Slate and dark brown sections frame the front fitting above a tan panel. The back includes a zip pocket. Rectangular body with a folded front flap.",
     "collection": "Handbags",
     "images": [
-      "images/product-33-front.png",
-      "images/product-33-side.png",
-      "images/product-33-back.png"
+      "images/product-33-front.avif",
+      "images/product-33-side.avif",
+      "images/product-33-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1178,18 +1242,20 @@
       "product-32",
       "brown3-bag",
       "product-35"
-    ]
+    ],
+    "seoTitle": "Slate Colorblock Satchel in Pakistan | Roset",
+    "seoDescription": "Slate and dark brown sections frame the front fitting above a tan panel. The back includes a zip pocket."
   },
   {
     "id": "product-34",
     "name": "Orange Swirl Mini Tote",
-    "price": 0,
-    "description": "Raised swirls run across the bright orange body. Pale handles and side panels pick up the lighter trim.",
+    "price": 9500,
+    "description": "Raised swirls run across the bright orange body. Pale handles and side panels pick up the lighter trim. Upright mini tote with flared sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-34-front.png",
-      "images/product-34-side.png",
-      "images/product-34-back.png"
+      "images/product-34-front.avif",
+      "images/product-34-side.avif",
+      "images/product-34-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1212,18 +1278,20 @@
       "product-4",
       "product-5",
       "product-6"
-    ]
+    ],
+    "seoTitle": "Orange Swirl Mini Tote in Pakistan | Roset",
+    "seoDescription": "Raised swirls run across the bright orange body. Pale handles and side panels pick up the lighter trim."
   },
   {
     "id": "product-35",
     "name": "Pewter Metallic Satchel",
-    "price": 0,
-    "description": "A metallic pewter finish picks out the folds in the body. The short dark handle sits above the framed opening.",
+    "price": 9500,
+    "description": "A metallic pewter finish picks out the folds in the body. The short dark handle sits above the framed opening. Low, wide satchel with a framed top.",
     "collection": "Handbags",
     "images": [
-      "images/product-35-front.png",
-      "images/product-35-side.png",
-      "images/product-35-back.png"
+      "images/product-35-front.avif",
+      "images/product-35-side.avif",
+      "images/product-35-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1247,18 +1315,20 @@
       "product-33",
       "brown3-bag",
       "product-19"
-    ]
+    ],
+    "seoTitle": "Pewter Metallic Satchel in Pakistan | Roset",
+    "seoDescription": "A metallic pewter finish picks out the folds in the body. The short dark handle sits above the framed opening."
   },
   {
     "id": "product-36",
     "name": "Pink & Ivory Mini Satchel",
     "price": 0,
-    "description": "A blush upper band meets an ivory lower panel. The slim pink handle attaches through gold-tone rings.",
+    "description": "A blush upper band meets an ivory lower panel. The slim pink handle attaches through gold-tone rings. Small rectangular satchel with folded sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-36-front.png",
-      "images/product-36-side.png",
-      "images/product-36-back.png"
+      "images/product-36-front.avif",
+      "images/product-36-side.avif",
+      "images/product-36-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1282,18 +1352,20 @@
       "product-19",
       "product-32",
       "product-33"
-    ]
+    ],
+    "seoTitle": "Pink & Ivory Mini Satchel in Pakistan | Roset",
+    "seoDescription": "A blush upper band meets an ivory lower panel. The slim pink handle attaches through gold-tone rings."
   },
   {
     "id": "product-37",
     "name": "Midnight Floral Shoulder Bag",
-    "price": 0,
-    "description": "Bright blue, pink and lilac flowers stand out against a dark front. A short curved strap and side clips frame the print.",
+    "price": 4999,
+    "description": "Bright blue, pink and lilac flowers stand out against a dark front. A short curved strap and side clips frame the print. Low shoulder bag with a broad front panel.",
     "collection": "Handbags",
     "images": [
-      "images/product-37-front.png",
-      "images/product-37-side.png",
-      "images/product-37-back.png"
+      "images/product-37-front.avif",
+      "images/product-37-side.avif",
+      "images/product-37-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1317,19 +1389,21 @@
       "white-bag",
       "brown-bag",
       "brown2-bag"
-    ]
+    ],
+    "seoTitle": "Midnight Floral Shoulder Bag in Pakistan | Roset",
+    "seoDescription": "Bright blue, pink and lilac flowers stand out against a dark front. A short curved strap and side clips frame the print."
   },
   {
     "id": "product-38",
     "name": "Black Crystal Frame Clutch",
-    "price": 0,
-    "description": "Fine black stones cover the tapered body. A black handle arches above the bright metal frame.",
+    "price": 4999,
+    "description": "Fine black stones cover the tapered body. A black handle arches above the bright metal frame. Wider base beneath a narrow framed opening.",
     "collection": "Handbags",
     "images": [
-      "images/product-38-front.png",
-      "images/product-38-side.png",
-      "images/product-38-back.png",
-      "images/product-38-other-side.png"
+      "images/product-38-front.avif",
+      "images/product-38-side.avif",
+      "images/product-38-back.avif",
+      "images/product-38-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1353,18 +1427,20 @@
       "product-41",
       "product-47",
       "product-50"
-    ]
+    ],
+    "seoTitle": "Black Crystal Frame Clutch in Pakistan | Roset",
+    "seoDescription": "Fine black stones cover the tapered body. A black handle arches above the bright metal frame."
   },
   {
     "id": "product-39",
     "name": "Gold Ring Handle Clutch",
-    "price": 0,
-    "description": "A circular gold-tone handle rises above a field of tiny gold-toned stones. A round clasp sits at the centre of the frame.",
+    "price": 4999,
+    "description": "A circular gold-tone handle rises above a field of tiny gold-toned stones. A round clasp sits at the centre of the frame. Wide framed clutch with tapered ends.",
     "collection": "Handbags",
     "images": [
-      "images/product-39-front.png",
-      "images/product-39-side.png",
-      "images/product-39-back.png"
+      "images/product-39-front.avif",
+      "images/product-39-side.avif",
+      "images/product-39-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1387,18 +1463,20 @@
       "product-42",
       "product-49",
       "product-54"
-    ]
+    ],
+    "seoTitle": "Gold Ring Handle Clutch in Pakistan | Roset",
+    "seoDescription": "A circular gold-tone handle rises above a field of tiny gold-toned stones. A round clasp sits at the centre of the frame."
   },
   {
     "id": "product-40",
     "name": "Emerald Crystal Box Clutch",
-    "price": 0,
-    "description": "Emerald stones fill the rectangular face, edged in polished gold-tone trim. The handle is built into the frame.",
+    "price": 5200,
+    "description": "Emerald stones fill the rectangular face, edged in polished gold-tone trim. The handle is built into the frame. Rounded rectangle with a narrow framed side.",
     "collection": "Handbags",
     "images": [
-      "images/product-40-front.png",
-      "images/product-40-side.png",
-      "images/product-40-back.png"
+      "images/product-40-front.avif",
+      "images/product-40-side.avif",
+      "images/product-40-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1421,18 +1499,20 @@
       "product-43",
       "product-38",
       "product-42"
-    ]
+    ],
+    "seoTitle": "Emerald Crystal Box Clutch in Pakistan | Roset",
+    "seoDescription": "Emerald stones fill the rectangular face, edged in polished gold-tone trim. The handle is built into the frame."
   },
   {
     "id": "product-41",
     "name": "Black Ring Handle Clutch",
-    "price": 0,
-    "description": "Black stones and a dark circular handle give the clutch a tonal finish. A round clasp marks the centre.",
+    "price": 4999,
+    "description": "Black stones and a dark circular handle give the clutch a tonal finish. A round clasp marks the centre. Wide framed clutch with a tapered profile.",
     "collection": "Handbags",
     "images": [
-      "images/product-41-front.png",
-      "images/product-41-side.png",
-      "images/product-41-back.png"
+      "images/product-41-front.avif",
+      "images/product-41-side.avif",
+      "images/product-41-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1455,18 +1535,20 @@
       "product-38",
       "product-47",
       "product-50"
-    ]
+    ],
+    "seoTitle": "Black Ring Handle Clutch in Pakistan | Roset",
+    "seoDescription": "Black stones and a dark circular handle give the clutch a tonal finish. A round clasp marks the centre."
   },
   {
     "id": "product-42",
     "name": "Gold Woven Box Clutch",
-    "price": 0,
-    "description": "An alternating diagonal texture gives the gold box its woven look. A faceted clasp sits between the handles.",
+    "price": 4999,
+    "description": "An alternating diagonal texture gives the gold box its woven look. A faceted clasp sits between the handles. Rectangular box with a straight framed opening.",
     "collection": "Handbags",
     "images": [
-      "images/product-42-front.png",
-      "images/product-42-side.png",
-      "images/product-42-back.png"
+      "images/product-42-front.avif",
+      "images/product-42-side.avif",
+      "images/product-42-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1489,20 +1571,22 @@
       "product-39",
       "product-49",
       "product-54"
-    ]
+    ],
+    "seoTitle": "Gold Woven Box Clutch in Pakistan | Roset",
+    "seoDescription": "An alternating diagonal texture gives the gold box its woven look. A faceted clasp sits between the handles."
   },
   {
     "id": "product-43",
     "name": "Flame Crystal Box Clutch",
-    "price": 0,
-    "description": "Yellow and red-orange flames rise against a deep blue crystal ground. The open view shows a dark lining and chain.",
+    "price": 3500,
+    "description": "Yellow and red-orange flames rise against a deep blue crystal ground. The open view shows a dark lining and chain. Rectangular box clutch with rounded corners.",
     "collection": "Handbags",
     "images": [
-      "images/product-43-front.png",
-      "images/product-43-side.png",
-      "images/product-43-flat.png",
-      "images/product-43-angled.png",
-      "images/product-43-interior.png"
+      "images/product-43-front.avif",
+      "images/product-43-side.avif",
+      "images/product-43-flat.avif",
+      "images/product-43-angled.avif",
+      "images/product-43-interior.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1530,18 +1614,20 @@
       "product-40",
       "product-38",
       "product-42"
-    ]
+    ],
+    "seoTitle": "Flame Crystal Box Clutch in Pakistan | Roset",
+    "seoDescription": "Yellow and red-orange flames rise against a deep blue crystal ground. The open view shows a dark lining and chain."
   },
   {
     "id": "product-44",
     "name": "Silver Snakeskin Print Clutch",
-    "price": 0,
-    "description": "A grey and black snakeskin print wraps around the body. A silver-tone oval cutout forms the handle.",
+    "price": 6500,
+    "description": "A grey and black snakeskin print wraps around the body. A silver-tone oval cutout forms the handle. Rounded upper corners above a wide base.",
     "collection": "Handbags",
     "images": [
-      "images/product-44-front.png",
-      "images/product-44-side.png",
-      "images/product-44-back.png"
+      "images/product-44-front.avif",
+      "images/product-44-side.avif",
+      "images/product-44-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1565,18 +1651,20 @@
       "product-29",
       "product-46",
       "product-53"
-    ]
+    ],
+    "seoTitle": "Silver Snakeskin Print Clutch in Pakistan | Roset",
+    "seoDescription": "A grey and black snakeskin print wraps around the body. A silver-tone oval cutout forms the handle."
   },
   {
     "id": "product-45",
     "name": "Gold Jeweled Flap Bag",
-    "price": 0,
-    "description": "Clear teardrop-shaped stones radiate across the gold flap. The reverse has diamond quilting and a slip pocket.",
+    "price": 6999,
+    "description": "Clear teardrop-shaped stones radiate across the gold flap. The reverse has diamond quilting and a slip pocket. Rectangular flap bag with folded sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-45-front.png",
-      "images/product-45-side.png",
-      "images/product-45-back.png"
+      "images/product-45-front.avif",
+      "images/product-45-side.avif",
+      "images/product-45-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1599,19 +1687,21 @@
       "product-2",
       "product-3",
       "product-14"
-    ]
+    ],
+    "seoTitle": "Gold Jeweled Flap Bag in Pakistan | Roset",
+    "seoDescription": "Clear teardrop-shaped stones radiate across the gold flap. The reverse has diamond quilting and a slip pocket."
   },
   {
     "id": "product-46",
     "name": "Silver Apple Clutch",
-    "price": 0,
-    "description": "Small silver stones follow the outline of an apple with a bite-shaped curve along one side. A stem and leaf finish the top.",
+    "price": 4999,
+    "description": "Small silver stones follow the outline of an apple with a bite-shaped curve along one side. A stem and leaf finish the top. Rounded fruit silhouette around a metal frame.",
     "collection": "Handbags",
     "images": [
-      "images/product-46-front.png",
-      "images/product-46-side.png",
-      "images/product-46-back.png",
-      "images/product-46-other-side.png"
+      "images/product-46-front.avif",
+      "images/product-46-side.avif",
+      "images/product-46-back.avif",
+      "images/product-46-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1635,18 +1725,20 @@
       "product-29",
       "product-44",
       "product-53"
-    ]
+    ],
+    "seoTitle": "Silver Apple Clutch in Pakistan | Roset",
+    "seoDescription": "Small silver stones follow the outline of an apple with a bite-shaped curve along one side. A stem and leaf finish the top."
   },
   {
     "id": "product-47",
     "name": "Black Jeweled Buckle Clutch",
-    "price": 0,
-    "description": "A buckle-shaped arrangement of clear stones stands out against a black crystal face. The short handle clips to the frame.",
+    "price": 4999,
+    "description": "A buckle-shaped arrangement of clear stones stands out against a black crystal face. The short handle clips to the frame. Slim rectangular framed body.",
     "collection": "Handbags",
     "images": [
-      "images/product-47-front.png",
-      "images/product-47-side.png",
-      "images/product-47-back.png"
+      "images/product-47-front.avif",
+      "images/product-47-side.avif",
+      "images/product-47-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1669,18 +1761,20 @@
       "product-38",
       "product-41",
       "product-50"
-    ]
+    ],
+    "seoTitle": "Black Jeweled Buckle Clutch in Pakistan | Roset",
+    "seoDescription": "A buckle-shaped arrangement of clear stones stands out against a black crystal face. The short handle clips to the frame."
   },
   {
     "id": "product-48",
     "name": "Ivory Pearl Box Clutch",
-    "price": 0,
-    "description": "Rows of ivory pearl-like beads trace nested rectangles across the body. A large round clasp sits above the gold-tone frame.",
+    "price": 5200,
+    "description": "Rows of ivory pearl-like beads trace nested rectangles across the body. A large round clasp sits above the gold-tone frame. Rectangular box clutch with rounded corners.",
     "collection": "Handbags",
     "images": [
-      "images/product-48-front.png",
-      "images/product-48-side.png",
-      "images/product-48-back.png"
+      "images/product-48-front.avif",
+      "images/product-48-side.avif",
+      "images/product-48-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1703,18 +1797,20 @@
       "product-40",
       "product-42",
       "product-43"
-    ]
+    ],
+    "seoTitle": "Ivory Pearl Box Clutch in Pakistan | Roset",
+    "seoDescription": "Rows of ivory pearl-like beads trace nested rectangles across the body. A large round clasp sits above the gold-tone frame."
   },
   {
     "id": "product-49",
     "name": "Gold Peacock Clutch",
-    "price": 0,
-    "description": "A gold-tone peacock fans its stone-set tail across the upper front. A sparkling handle clips to the frame.",
+    "price": 4999,
+    "description": "A gold-tone peacock fans its stone-set tail across the upper front. A sparkling handle clips to the frame. Rounded rectangular body with a narrow frame.",
     "collection": "Handbags",
     "images": [
-      "images/product-49-front.png",
-      "images/product-49-side.png",
-      "images/product-49-back.png"
+      "images/product-49-front.avif",
+      "images/product-49-side.avif",
+      "images/product-49-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1737,18 +1833,20 @@
       "product-39",
       "product-42",
       "product-54"
-    ]
+    ],
+    "seoTitle": "Gold Peacock Clutch in Pakistan | Roset",
+    "seoDescription": "A gold-tone peacock fans its stone-set tail across the upper front. A sparkling handle clips to the frame."
   },
   {
     "id": "product-50",
     "name": "Black Peacock Clutch",
-    "price": 0,
-    "description": "A silver-tone peacock spreads its tail across a black crystal ground. The handle echoes the dark body.",
+    "price": 4999,
+    "description": "A silver-tone peacock spreads its tail across a black crystal ground. The handle echoes the dark body. Rounded rectangular body with a narrow frame.",
     "collection": "Handbags",
     "images": [
-      "images/product-50-front.png",
-      "images/product-50-side.png",
-      "images/product-50-back.png"
+      "images/product-50-front.avif",
+      "images/product-50-side.avif",
+      "images/product-50-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1771,18 +1869,20 @@
       "product-38",
       "product-41",
       "product-47"
-    ]
+    ],
+    "seoTitle": "Black Peacock Clutch in Pakistan | Roset",
+    "seoDescription": "A silver-tone peacock spreads its tail across a black crystal ground. The handle echoes the dark body."
   },
   {
     "id": "product-51",
     "name": "Brown Buckle Satchel",
-    "price": 0,
-    "description": "A textured brown flap meets two buckle straps, with metal corner guards at its lower edge. The side panels have a smoother finish.",
+    "price": 4500,
+    "description": "A textured brown flap meets two buckle straps, with metal corner guards at its lower edge. The side panels have a smoother finish. Box-shaped satchel with broad side gussets.",
     "collection": "Handbags",
     "images": [
-      "images/product-51-front.png",
-      "images/product-51-side.png",
-      "images/product-51-back.png"
+      "images/product-51-front.avif",
+      "images/product-51-side.avif",
+      "images/product-51-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1805,19 +1905,21 @@
       "brown3-bag",
       "product-32",
       "product-33"
-    ]
+    ],
+    "seoTitle": "Brown Buckle Satchel in Pakistan | Roset",
+    "seoDescription": "A textured brown flap meets two buckle straps, with metal corner guards at its lower edge. The side panels have a smoother finish."
   },
   {
     "id": "product-52",
     "name": "Black Marquise Stone Clutch",
-    "price": 0,
-    "description": "Black marquise-shaped stones overlap across the long flap. The side views show a rounded base and dark gussets.",
+    "price": 4500,
+    "description": "Black marquise-shaped stones overlap across the long flap. The side views show a rounded base and dark gussets. Elongated fold-over clutch with rounded ends.",
     "collection": "Handbags",
     "images": [
-      "images/product-52-front.png",
-      "images/product-52-side.png",
-      "images/product-52-back.png",
-      "images/product-52-other-side.png"
+      "images/product-52-front.avif",
+      "images/product-52-side.avif",
+      "images/product-52-back.avif",
+      "images/product-52-other-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1841,18 +1943,20 @@
       "product-53",
       "product-54",
       "product-38"
-    ]
+    ],
+    "seoTitle": "Black Marquise Stone Clutch in Pakistan | Roset",
+    "seoDescription": "Black marquise-shaped stones overlap across the long flap. The side views show a rounded base and dark gussets."
   },
   {
     "id": "product-53",
     "name": "Silver Marquise Stone Clutch",
-    "price": 0,
-    "description": "Clear marquise-shaped stones scatter across the silver flap and reverse. The side panel has a smoother silver finish.",
+    "price": 4500,
+    "description": "Clear marquise-shaped stones scatter across the silver flap and reverse. The side panel has a smoother silver finish. Long fold-over shape with a curved base.",
     "collection": "Handbags",
     "images": [
-      "images/product-53-front.png",
-      "images/product-53-side.png",
-      "images/product-53-back.png"
+      "images/product-53-front.avif",
+      "images/product-53-side.avif",
+      "images/product-53-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1875,17 +1979,19 @@
       "product-52",
       "product-54",
       "product-29"
-    ]
+    ],
+    "seoTitle": "Silver Marquise Stone Clutch in Pakistan | Roset",
+    "seoDescription": "Clear marquise-shaped stones scatter across the silver flap and reverse. The side panel has a smoother silver finish."
   },
   {
     "id": "product-54",
     "name": "Gold Marquise Stone Clutch",
-    "price": 0,
-    "description": "Champagne-gold marquise stones cover the broad panel. A side view shows the gold-toned gusset beneath the fold-over flap.",
+    "price": 4500,
+    "description": "Champagne-gold marquise stones cover the broad panel. A side view shows the gold-toned gusset beneath the fold-over flap. Elongated clutch with a rounded golden side panel.",
     "collection": "Handbags",
     "images": [
-      "images/product-54-back.png",
-      "images/product-54-side.png"
+      "images/product-54-back.avif",
+      "images/product-54-side.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1907,18 +2013,20 @@
       "product-52",
       "product-53",
       "product-39"
-    ]
+    ],
+    "seoTitle": "Gold Marquise Stone Clutch in Pakistan | Roset",
+    "seoDescription": "Champagne-gold marquise stones cover the broad panel. A side view shows the gold-toned gusset beneath the fold-over flap."
   },
   {
     "id": "product-55",
     "name": "Peach & Cream Crossbody",
     "price": 0,
-    "description": "A peach flap sits above a cream front pocket, both edged in pink piping. Gold-tone clips connect the strap to the side rings.",
+    "description": "A peach flap sits above a cream front pocket, both edged in pink piping. Gold-tone clips connect the strap to the side rings. Rectangular crossbody with defined side gussets.",
     "collection": "Handbags",
     "images": [
-      "images/product-55-front.png",
-      "images/product-55-side.png",
-      "images/product-55-back.png"
+      "images/product-55-front.avif",
+      "images/product-55-side.avif",
+      "images/product-55-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1942,18 +2050,20 @@
       "product-1",
       "product-19",
       "product-32"
-    ]
+    ],
+    "seoTitle": "Peach & Cream Crossbody in Pakistan | Roset",
+    "seoDescription": "A peach flap sits above a cream front pocket, both edged in pink piping. Gold-tone clips connect the strap to the side rings."
   },
   {
     "id": "product-56",
     "name": "Black Pleated Top Handle",
     "price": 0,
-    "description": "Soft vertical folds gather into a geometric centre clasp. The smooth black back has a horizontal zip pocket.",
+    "description": "Soft vertical folds gather into a geometric centre clasp. The smooth black back has a horizontal zip pocket. Structured trapezoid with a wide flat base.",
     "collection": "Handbags",
     "images": [
-      "images/product-56-front.png",
-      "images/product-56-side.png",
-      "images/product-56-back.png"
+      "images/product-56-front.avif",
+      "images/product-56-side.avif",
+      "images/product-56-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -1976,18 +2086,20 @@
       "product-10",
       "product-14",
       "product-22"
-    ]
+    ],
+    "seoTitle": "Black Pleated Top Handle in Pakistan | Roset",
+    "seoDescription": "Soft vertical folds gather into a geometric centre clasp. The smooth black back has a horizontal zip pocket."
   },
   {
     "id": "product-57",
     "name": "Burgundy Charm Tote",
     "price": 0,
-    "description": "A burgundy textured body contrasts with smoother handle tabs. A padded letter charm and knotted cords hang from the front ring.",
+    "description": "A burgundy textured body contrasts with smoother handle tabs. A padded letter charm and knotted cords hang from the front ring. Upright tote with a widened base.",
     "collection": "Handbags",
     "images": [
-      "images/product-57-front.png",
-      "images/product-57-side.png",
-      "images/product-57-back.png"
+      "images/product-57-front.avif",
+      "images/product-57-side.avif",
+      "images/product-57-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -2010,18 +2122,20 @@
       "product-4",
       "product-5",
       "product-6"
-    ]
+    ],
+    "seoTitle": "Burgundy Charm Tote in Pakistan | Roset",
+    "seoDescription": "A burgundy textured body contrasts with smoother handle tabs. A padded letter charm and knotted cords hang from the front ring."
   },
   {
     "id": "product-58",
     "name": "Silver Iridescent Crystal Tote",
-    "price": 0,
-    "description": "Silver stones surround an iridescent centre panel. Metallic handles thread through round fittings beside a dangling charm.",
+    "price": 9000,
+    "description": "Silver stones surround an iridescent centre panel. Metallic handles thread through round fittings beside a dangling charm. Rectangular mini tote with stone-covered sides.",
     "collection": "Handbags",
     "images": [
-      "images/product-58-front.png",
-      "images/product-58-side.png",
-      "images/product-58-back.png"
+      "images/product-58-front.avif",
+      "images/product-58-side.avif",
+      "images/product-58-back.avif"
     ],
     "featured": false,
     "newArrival": true,
@@ -2044,17 +2158,19 @@
       "product-23",
       "product-24",
       "product-4"
-    ]
+    ],
+    "seoTitle": "Silver Iridescent Crystal Tote in Pakistan | Roset",
+    "seoDescription": "Silver stones surround an iridescent centre panel. Metallic handles thread through round fittings beside a dangling charm."
   },
   {
     "id": "green-bag",
     "name": "Sage Flap Handbag",
-    "price": 0,
-    "description": "A soft sage flap folds over the structured front. The carry photo shows the bag held by its short top handle.",
+    "price": 3999,
+    "description": "A soft sage flap folds over the structured front. The carry photo shows the bag held by its short top handle. Upright handbag shown at hand-carry scale.",
     "collection": "Handbags",
     "images": [
-      "images/green-bag-front.png",
-      "images/green-bag-back.png"
+      "images/green-bag-front.avif",
+      "images/green-bag-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2076,17 +2192,19 @@
       "product-2",
       "product-3",
       "product-14"
-    ]
+    ],
+    "seoTitle": "Sage Flap Handbag in Pakistan | Roset",
+    "seoDescription": "A soft sage flap folds over the structured front. The carry photo shows the bag held by its short top handle."
   },
   {
     "id": "yellow-bag",
     "name": "Golden Gathered Handbag",
-    "price": 0,
-    "description": "A gathered gold-toned front contrasts with a smooth back. A horizontal zip pocket follows the rounded rear panel.",
+    "price": 11500,
+    "description": "A gathered gold-toned front contrasts with a smooth back. A horizontal zip pocket follows the rounded rear panel. Rounded body shown in hand for scale.",
     "collection": "Handbags",
     "images": [
-      "images/yellow-bag-front.png",
-      "images/yellow-bag-back.png"
+      "images/yellow-bag-front.avif",
+      "images/yellow-bag-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2109,17 +2227,19 @@
       "green-bag",
       "product-45",
       "product-2"
-    ]
+    ],
+    "seoTitle": "Golden Gathered Handbag in Pakistan | Roset",
+    "seoDescription": "A gathered gold-toned front contrasts with a smooth back. A horizontal zip pocket follows the rounded rear panel."
   },
   {
     "id": "white-bag",
     "name": "White Quilted Shoulder Bag",
-    "price": 0,
-    "description": "A white quilted band curves across the body below a single handle. Smooth pale panels frame the raised pattern.",
+    "price": 6000,
+    "description": "A white quilted band curves across the body below a single handle. Smooth pale panels frame the raised pattern. Tapered shoulders above a wide base.",
     "collection": "Handbags",
     "images": [
-      "images/white-bag-front.png",
-      "images/white-bag-back.png"
+      "images/white-bag-front.avif",
+      "images/white-bag-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2141,17 +2261,19 @@
       "brown-bag",
       "product-37",
       "brown2-bag"
-    ]
+    ],
+    "seoTitle": "White Quilted Shoulder Bag in Pakistan | Roset",
+    "seoDescription": "A white quilted band curves across the body below a single handle. Smooth pale panels frame the raised pattern."
   },
   {
     "id": "brown-bag",
     "name": "Taupe Quilted Shoulder Bag",
-    "price": 0,
-    "description": "Rounded quilting gives the taupe front a pillowed surface. The plain back shows the tapered outline.",
+    "price": 6000,
+    "description": "Rounded quilting gives the taupe front a pillowed surface. The plain back shows the tapered outline. Wide base with sloping shoulders.",
     "collection": "Handbags",
     "images": [
-      "images/brown-bag-front.png",
-      "images/brown-bag-back.png"
+      "images/brown-bag-front.avif",
+      "images/brown-bag-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2173,17 +2295,19 @@
       "white-bag",
       "brown2-bag",
       "product-37"
-    ]
+    ],
+    "seoTitle": "Taupe Quilted Shoulder Bag in Pakistan | Roset",
+    "seoDescription": "Rounded quilting gives the taupe front a pillowed surface. The plain back shows the tapered outline."
   },
   {
     "id": "black-bag",
     "name": "Black Flap Satchel",
-    "price": 0,
-    "description": "A textured black flap folds over a structured body. A small gold-tone fitting marks its lower edge.",
+    "price": 4500,
+    "description": "A textured black flap folds over a structured body. A small gold-tone fitting marks its lower edge. Box-shaped satchel with a straight base.",
     "collection": "Handbags",
     "images": [
-      "images/black-front.png",
-      "images/black-back.png"
+      "images/black-front.avif",
+      "images/black-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2205,17 +2329,19 @@
       "product-14",
       "product-19",
       "product-32"
-    ]
+    ],
+    "seoTitle": "Black Flap Satchel in Pakistan | Roset",
+    "seoDescription": "A textured black flap folds over a structured body. A small gold-tone fitting marks its lower edge."
   },
   {
     "id": "brown2-bag",
     "name": "Caramel Chain Shoulder Bag",
-    "price": 0,
-    "description": "Soft folds gather beneath the curved caramel strap. Chain links join the strap to either side of the body.",
+    "price": 3500,
+    "description": "Soft folds gather beneath the curved caramel strap. Chain links join the strap to either side of the body. Soft-sided shoulder shape with a curved upper edge.",
     "collection": "Handbags",
     "images": [
-      "images/image.png",
-      "images/image copy.png"
+      "images/image.avif",
+      "images/image copy.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2237,17 +2363,19 @@
       "brown-bag",
       "product-37",
       "white-bag"
-    ]
+    ],
+    "seoTitle": "Caramel Chain Shoulder Bag in Pakistan | Roset",
+    "seoDescription": "Soft folds gather beneath the curved caramel strap. Chain links join the strap to either side of the body."
   },
   {
     "id": "green2-bag",
     "name": "Green Patterned Mini Tote",
-    "price": 0,
-    "description": "A pale and green pattern runs across the front and handles. Dark metal rings secure the handles and a charm hangs on one side.",
+    "price": 4999,
+    "description": "A pale and green pattern runs across the front and handles. Dark metal rings secure the handles and a charm hangs on one side. Upright mini tote with straight sides.",
     "collection": "Handbags",
     "images": [
-      "images/green-front.png",
-      "images/green-back.png"
+      "images/green-front.avif",
+      "images/green-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2270,17 +2398,19 @@
       "product-18",
       "product-16",
       "product-4"
-    ]
+    ],
+    "seoTitle": "Green Patterned Mini Tote in Pakistan | Roset",
+    "seoDescription": "A pale and green pattern runs across the front and handles. Dark metal rings secure the handles and a charm hangs on one side."
   },
   {
     "id": "brown3-bag",
     "name": "Brown Contrast Trim Satchel",
-    "price": 0,
-    "description": "Cool grey trim outlines a brown quilted flap. A short dark handle arches over the rectangular body.",
+    "price": 3500,
+    "description": "Cool grey trim outlines a brown quilted flap. A short dark handle arches over the rectangular body. Box-shaped satchel with a broad flap.",
     "collection": "Handbags",
     "images": [
-      "images/brown-front.png",
-      "images/brown-back.png"
+      "images/brown-front.avif",
+      "images/brown-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2303,17 +2433,19 @@
       "product-51",
       "product-33",
       "product-32"
-    ]
+    ],
+    "seoTitle": "Brown Contrast Trim Satchel in Pakistan | Roset",
+    "seoDescription": "Cool grey trim outlines a brown quilted flap. A short dark handle arches over the rectangular body."
   },
   {
     "id": "white2-bag",
     "name": "Ivory Quilted Flap Bag",
-    "price": 0,
-    "description": "Diamond quilting covers an ivory flap with a small centred fitting. A slim top handle follows the curve above it.",
+    "price": 3500,
+    "description": "Diamond quilting covers an ivory flap with a small centred fitting. A slim top handle follows the curve above it. Wide rectangular bag with a full front flap.",
     "collection": "Handbags",
     "images": [
-      "images/white-front.png",
-      "images/white-back.png"
+      "images/white-front.avif",
+      "images/white-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2336,17 +2468,19 @@
       "product-2",
       "product-3",
       "product-14"
-    ]
+    ],
+    "seoTitle": "Ivory Quilted Flap Bag in Pakistan | Roset",
+    "seoDescription": "Diamond quilting covers an ivory flap with a small centred fitting. A slim top handle follows the curve above it."
   },
   {
     "id": "brown4-bag",
     "name": "Chocolate Everyday Tote",
-    "price": 0,
-    "description": "Dark brown handles extend down the front of the chocolate body. A matching hanging detail sits beside one handle.",
+    "price": 3500,
+    "description": "Dark brown handles extend down the front of the chocolate body. A matching hanging detail sits beside one handle. Upright tote with gently tapered sides.",
     "collection": "Handbags",
     "images": [
-      "images/brown3-front.png",
-      "images/brown3-back.png"
+      "images/brown3-front.avif",
+      "images/brown3-back.avif"
     ],
     "featured": true,
     "newArrival": true,
@@ -2368,6 +2502,8 @@
       "product-4",
       "product-5",
       "product-6"
-    ]
+    ],
+    "seoTitle": "Chocolate Everyday Tote in Pakistan | Roset",
+    "seoDescription": "Dark brown handles extend down the front of the chocolate body. A matching hanging detail sits beside one handle."
   }
 ]
