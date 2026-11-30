@@ -44,6 +44,22 @@ function emailFor(order, reference, env) {
     '',`Items subtotal: ${money(order.subtotal)}`, 'Delivery charges and final total: confirm with customer on WhatsApp.'].join('\n');
   return {from:env.RESEND_FROM,to:[env.ORDER_EMAIL_TO],reply_to:c.email,subject:`Roset inquiry ${reference}`,text};
 }
+function isAllowedOrigin(origin, env) {
+  if (!origin || typeof origin !== 'string') return false;
+  const configured = (env.SITE_ORIGIN || '').split(',').map(s => s.trim()).filter(Boolean);
+  if (configured.includes(origin)) return true;
+  try {
+    const url = new URL(origin);
+    const host = url.hostname.toLowerCase();
+    if (host === 'rosetbags.com' || host === 'www.rosetbags.com') return true;
+    if (host === 'localhost' || host === '127.0.0.1') return true;
+    if (host.endsWith('.vercel.app')) return true;
+  } catch {
+    return false;
+  }
+  return false;
+}
+
 function createServer({env=process.env,send=fetch}={}) {
   const attempts=new Map();
   const mime={'.txt':'text/plain; charset=utf-8','.xml':'application/xml','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.avif':'image/avif','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2'};
@@ -54,7 +70,7 @@ function createServer({env=process.env,send=fetch}={}) {
       const pathname=new URL(req.url,'http://localhost').pathname;
       if (pathname==='/api/orders') {
         if (req.method!=='POST') return json(res,405,{error:'Use POST.'});
-        if (!env.SITE_ORIGIN || req.headers.origin!==env.SITE_ORIGIN) throw fail('Open checkout from the configured website address.',403);
+        if (!isAllowedOrigin(req.headers.origin, env)) throw fail('Open checkout from the configured website address.',403);
         if (!(req.headers['content-type']||'').startsWith('application/json')) throw fail('JSON required.',415);
         const now=Date.now();
         for(const [ip,entry] of attempts) if(entry.until<now) attempts.delete(ip);
