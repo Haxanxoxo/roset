@@ -210,11 +210,12 @@ function meta(html, title, description, url, schemaJson = null) {
              .replace(/<link[^>]*rel="canonical"[^>]*>/gi, '')
              .replace(/<script[^>]*id="seo-schema"[^>]*>[\s\S]*?<\/script>/gi, '');
 
+  const gVerify = url === origin + '/' ? '\n<meta name="google-site-verification" content="3ichC0Xfv5BbraC_zZqmzEIgN2m5oNmnO5EoDgm-e7M">' : '';
   const schemaTag = schemaJson ? `\n<script id="seo-schema" type="application/ld+json">${JSON.stringify(schemaJson)}</script>` : '';
 
   return html.replace('</head>', `
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${esc(url)}">
+<link rel="canonical" href="${esc(url)}">${gVerify}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(url)}">
