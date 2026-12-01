@@ -23,4 +23,13 @@
 @media(prefers-reduced-motion:reduce){.nav-shade{transition:none}}
 
 .quote-preview-note{text-align:center;font-size:9px;letter-spacing:.12em;color:#72675b;margin:0 20px 28px;line-height:1.7}.testi-slide[hidden]{display:none}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:9px;background:#25d366;color:#fff;text-decoration:none;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.22);font:600 13px/1 Montserrat,Arial,sans-serif;transition:transform .2s,background .2s,box-shadow .2s}
+.wa-float:hover{background:#1ebe5b;transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.wa-float:focus-visible{outline:2px solid #2c211b;outline-offset:3px}
+.wa-float svg{width:24px;height:24px;flex-shrink:0}
+@media(max-width:600px){
+  .wa-float{right:16px;bottom:18px;padding:13px;border-radius:50%}
+  .wa-float-label{display:none}
+  .product-page .wa-float{bottom:78px}
+}
 
