@@ -31,7 +31,7 @@ function meta(html, title, description, url, schemaJson = null, extra = {}) {
   html = html.replace(/<meta[^>]*(?:property="og:[^"]*"|name="twitter:[^"]*"|name="keywords")[^>]*>/gi, '');
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${esc(title)}</title>`)
     .replace(/<meta[^>]*name="description"[^>]*>/gi, '')
-    .replace(/<link[^>]*rel="canonical"[^>]*>/gi, '')
+    .replace(/<link[^>]*rel="(?:canonical|icon|shortcut icon|apple-touch-icon)"[^>]*>/gi, '')
     .replace(/<script[^>]*id="seo-schema"[^>]*>[\s\S]*?<\/script>/gi, '');
 
   const gVerify = url === origin + '/' ? '\n<meta name="google-site-verification" content="3ichC0Xfv5BbraC_zZqmzEIgN2m5oNmnO5EoDgm-e7M">' : '';
@@ -39,10 +39,11 @@ function meta(html, title, description, url, schemaJson = null, extra = {}) {
   const ogType = extra.ogType || 'website';
   const ogImage = extra.image || (origin + '/images/roset-hero.avif');
   const schemaTag = schemaJson ? `\n<script id="seo-schema" type="application/ld+json">${JSON.stringify(schemaJson)}</script>` : '';
+  const favicons = `\n<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">\n<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">\n<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">\n<link rel="shortcut icon" href="images/favicon.jpg">`;
 
   return html.replace('</head>', `
 <meta name="description" content="${esc(description)}">${kwTag}
-<link rel="canonical" href="${esc(url)}">${gVerify}
+<link rel="canonical" href="${esc(url)}">${favicons}${gVerify}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(url)}">
@@ -312,7 +313,7 @@ const homeSchema = [
     name: 'Roset Pakistan',
     alternateName: ['Roset Bags', 'Roset Luxury Handbags'],
     url: origin,
-    logo: `${origin}/images/roset-hero.avif`,
+    logo: `${origin}/images/favicon-192x192.png`,
     image: `${origin}/images/roset-hero.avif`,
     sameAs: [
       'https://www.instagram.com/roset.bags',
