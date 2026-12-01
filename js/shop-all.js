@@ -209,7 +209,9 @@ async function loadShopCatalog() {
       image.loading = 'lazy';
       image.src = src;
       const view = product.views?.[index];
-      image.alt = product.name + ', ' + (view ? view.toLowerCase() + ' view' : 'photo ' + (index + 1));
+      const colorText = product.colorName || (product.colors || []).join(' & ');
+      const typeText = (product.type || 'handbag').toLowerCase();
+      image.alt = `${product.name}${colorText ? ' (' + colorText + ')' : ''} — ${typeText} in Pakistan, ${view ? view.toLowerCase() + ' view' : 'photo ' + (index + 1)}`;
       track.append(image);
       const dot = document.createElement('div');
       dot.className = index === 0 ? 'dot active' : 'dot';

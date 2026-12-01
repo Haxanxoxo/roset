@@ -32,10 +32,13 @@ function setupGallery(product) {
   function selectPhoto(index) {
     activePhoto = (index + photos.length) % photos.length;
     const label = labels[activePhoto];
+    const colorDesc = product.colorName || (product.colors || []).join(' & ');
+    const styleDesc = (product.type || 'handbag').toLowerCase();
+    const seoAlt = `${product.name}${colorDesc ? ' in ' + colorDesc : ''} — luxury women's ${styleDesc} in Pakistan, ${label.toLowerCase()}`;
     for (const id of ['main-photo', 'large-photo']) {
       const image = document.getElementById(id);
       image.src = photos[activePhoto];
-      image.alt = product.name + ', ' + label.toLowerCase();
+      image.alt = seoAlt;
     }
     thumbs.forEach((button, i) => button.setAttribute('aria-pressed', String(i === activePhoto)));
     const counter = (activePhoto + 1) + ' / ' + photos.length;
@@ -137,9 +140,25 @@ function renderRelated(product, products) {
 }
 
 function renderProduct(product, products, cart) {
-  document.title = product.seoTitle || product.name + ' | ROSET';
-  document.querySelector('link[rel=canonical]')?.setAttribute('href','https://rosetbags.com/product.html?id='+encodeURIComponent(product.id));
-  document.querySelector('meta[name="description"]').content = product.description;
+  const title = product.seoTitle || product.name + ' - Luxury Women’s Bag in Pakistan | ROSET';
+  const desc = product.seoDescription || product.description;
+  const canonical = 'https://www.rosetbags.com/product.html?id=' + encodeURIComponent(product.id);
+  document.title = title;
+  document.querySelector('link[rel=canonical]')?.setAttribute('href', canonical);
+  document.querySelector('meta[name="description"]')?.setAttribute('content', desc);
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', title);
+  document.querySelector('meta[property="og:description"]')?.setAttribute('content', desc);
+  document.querySelector('meta[property="og:url"]')?.setAttribute('content', canonical);
+  if (product.images?.[0]) {
+    const imgUrl = product.images[0].startsWith('http') ? product.images[0] : 'https://www.rosetbags.com/' + product.images[0];
+    let ogImg = document.querySelector('meta[property="og:image"]');
+    if (!ogImg) {
+      ogImg = document.createElement('meta');
+      ogImg.setAttribute('property', 'og:image');
+      document.head.append(ogImg);
+    }
+    ogImg.setAttribute('content', imgUrl);
+  }
   document.querySelectorAll('[data-product-name]').forEach(node => node.textContent = product.name);
   const price = displayPrice(product.price);
   document.querySelector('#detail-price').textContent = price;
