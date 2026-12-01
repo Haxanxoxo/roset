@@ -33,16 +33,16 @@
     const payload={...Object.fromEntries(values),consent:form.elements.consent.checked,items:currentLines.map(({product,qty})=>({id:product.id,qty}))};
     const serialized=JSON.stringify(payload);
     if(serialized!==lastPayload){requestId=crypto.randomUUID();lastPayload=serialized;}
-    sending=true;button.disabled=true;button.textContent='Sending inquiry…';error.textContent='';
+    sending=true;button.disabled=true;button.textContent='Submitting your order…';error.textContent='';
     try {
     const response=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,requestId}),signal:AbortSignal.timeout(25000)});
     const result=await response.json();
-    if(!response.ok)throw new Error(result.error||'Could not send your inquiry. Please retry.');
+    if(!response.ok)throw new Error(result.error||'Could not submit your order. Please retry.');
     const fields={reference:result.reference,name:values.get('name'),email:values.get('email'),phone:values.get('phone'),address:[values.get('address'),values.get('apartment'),values.get('city'),values.get('province'),values.get('postal')].filter(Boolean).join(', '),payment:values.get('payment')==='card'?'Card — arrange on WhatsApp':'Cash on delivery',subtotal:money(result.subtotal)};
-    Object.entries(fields).forEach(([key,value])=>confirmation.querySelector('[data-confirm='+key+']').textContent=value);
+    Object.entries(fields).forEach(([key,value])=>confirmation.querySelectorAll('[data-confirm='+key+']').forEach(el=>el.textContent=value));
     layout.hidden=true;confirmation.hidden=false;confirmation.focus();confirmation.scrollIntoView({behavior:'smooth',block:'start'});
     }catch(problem){error.textContent=problem.name==='TimeoutError'?'Could not confirm submission. Please retry; your bag is saved.':(problem instanceof TypeError?'Connection failed. Please check your connection and retry.':problem.message);}
-    finally{sending=false;button.disabled=!eligible;button.textContent='Send order inquiry →';}
+    finally{sending=false;button.disabled=!eligible;button.textContent='Place Order →';}
   });
   document.querySelector('#back-to-checkout').addEventListener('click',()=>{document.querySelector('.checkout-confirm').hidden=true;refresh();form.elements.name.focus();});
   window.addEventListener('storage',event=>{if(!event.key||event.key===bagKey)refresh();});
