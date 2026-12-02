@@ -1,4 +1,7 @@
 (() => {
+  document.querySelectorAll('.logo, .footer-logo').forEach(el => {
+    if (el.textContent.trim() === 'ROSET') el.textContent = 'ROSÉT';
+  });
   const categories = [['Crossbody Bags','Crossbody'],['Tote Bags','Tote'],['Clutches','Clutch'],['Shoulder Bags','Shoulder bag'],['Satchels','Satchel'],['Top Handle Bags','Top-handle bag']];
   const nav = document.querySelector('#nav-links, #shop-nav');
   if (nav) {
